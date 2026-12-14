@@ -1,0 +1,831 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Map Route &amp; Vehicle Selection — TECHX TRAVELS (Y5&#39;S)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b872fbb91d329345===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'electric-blue': '#00A8FF',
+        'metallic-silver': '#C2C7CE',
+        'success': '#34D399',
+        'on-success': '#003824',
+        'warning': '#FBBF24',
+        'on-warning': '#3D2900',
+        'dark-primary': '#95CCFF',
+        'dark-on-primary': '#003352',
+        'dark-primary-container': '#00A8FF',
+        'dark-on-primary-container': '#002B45',
+        'dark-secondary': '#A4CAF0',
+        'dark-on-secondary': '#013352',
+        'dark-secondary-container': '#214A6A',
+        'dark-on-secondary-container': '#CFE6FF',
+        'dark-tertiary': '#FFB877',
+        'dark-on-tertiary': '#4B2700',
+        'dark-tertiary-container': '#EC8701',
+        'dark-on-tertiary-container': '#3B1E00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F1419',
+        'dark-on-background': '#DEE3EA',
+        'dark-surface': '#0F1419',
+        'dark-surface-dim': '#0A0F14',
+        'dark-surface-bright': '#353A3F',
+        'dark-surface-container-lowest': '#0A0F14',
+        'dark-surface-container-low': '#171C21',
+        'dark-surface-container': '#1B2025',
+        'dark-surface-container-high': '#252A30',
+        'dark-surface-container-highest': '#30353B',
+        'dark-on-surface': '#DEE3EA',
+        'dark-surface-variant': '#3E4852',
+        'dark-on-surface-variant': '#BEC7D3',
+        'dark-outline': '#88929D',
+        'dark-outline-variant': '#3E4852',
+        'dark-inverse-surface': '#DEE3EA',
+        'dark-inverse-on-surface': '#171C21',
+        'dark-inverse-primary': '#006399',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Mulish:wght@600;700;800&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .reduce-motion *, .reduce-motion *::before, .reduce-motion *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary-container selection:text-dark-on-primary-container">
+  <div id="app-root" class="min-h-screen flex flex-col">
+
+    <!-- Shared Sticky Glassmorphic Header -->
+    <header class="sticky top-0 z-40 bg-dark-surface/85 backdrop-blur-md border-b border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+        <a href="../home/TechxTravelsHome.html" class="flex items-center gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded">
+          <div class="w-16 h-12 rounded-md bg-dark-surface-container-high border border-dark-outline-variant flex items-center justify-center shrink-0">
+            <svg width="52" height="34" viewBox="0 0 68 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M4 8L15 21V32M26 8L15 21" stroke="#00A8FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M45 8H32V19H40.5C44.5 19 46.5 21.5 46.5 25.5C46.5 29.5 44 32 40 32H31.5" stroke="#DEE3EA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M52 7V13M63 11.5C60.5 9 55 9.5 54 13C53 16.5 57 17.5 60 19C63 20.5 64 23.5 62.5 26.5C61 29.5 55.5 30 53 27.5" stroke="#95CCFF" stroke-width="3" stroke-linecap="round"></path>
+            </svg>
+          </div>
+          <div class="flex flex-col min-w-0">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="font-headline text-title-md sm:text-headline-md text-dark-on-surface tracking-tight">TECHX TRAVELS</span>
+              <span class="hidden sm:inline px-gutter-sm py-0.5 rounded bg-dark-secondary-container text-dark-on-secondary-container font-mono text-title-md">Y5&#39;S</span>
+            </div>
+            <span class="hidden sm:inline font-body text-label-sm text-dark-on-surface-variant">Your Journey. Our Responsibility.</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../home/TechxTravelsHome.html" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">Home</a>
+          <a href="#route-workspace" class="font-label text-label-lg text-dark-primary transition-colors duration-state-change">Route Map</a>
+          <a href="#vehicle-results" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">Cars &amp; Buses</a>
+          <a href="#fare-summary" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">Fare Summary</a>
+          <a href="#contact" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <button id="motion-toggle" type="button" aria-pressed="false" title="Toggle reduced motion" class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-sm py-2 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">motion_photos_paused</span>
+            <span>Motion</span>
+          </button>
+          <a href="#fare-summary" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md md:px-gutter-lg py-2 md:py-2.5 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:bg-dark-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            <span data-design-text-token="label-lg">Book Your Journey</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Interactive Google Maps Route & Trip Configurator -->
+      <section id="route-workspace" class="border-b border-dark-outline-variant bg-dark-surface-container-lowest">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-lg">
+            <div>
+              <span class="font-label text-label-sm uppercase tracking-wider text-dark-primary">Step 1 · Route &amp; Vehicle Selection</span>
+              <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface mt-gutter-xs">Interactive Highway Route &amp; Fleet Picker</h1>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span class="font-label text-label-sm text-dark-on-surface-variant">Quick Corridors:</span>
+              <button type="button" data-corridor="mumbai-pune" class="corridor-btn px-gutter-sm py-1 rounded-full bg-dark-secondary-container text-dark-on-secondary-container font-label text-label-sm">Mumbai → Pune</button>
+              <button type="button" data-corridor="mumbai-nashik" class="corridor-btn px-gutter-sm py-1 rounded-full bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm">Mumbai → Nashik</button>
+              <button type="button" data-corridor="pune-shirdi" class="corridor-btn px-gutter-sm py-1 rounded-full bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm">Pune → Shirdi</button>
+              <button type="button" data-corridor="mumbai-goa" class="corridor-btn px-gutter-sm py-1 rounded-full bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm">Mumbai → Goa</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+            <!-- Left: Interactive Dark-Mode Google Map Canvas -->
+            <div class="lg:col-span-7 rounded-lg bg-dark-surface-container border border-dark-outline-variant overflow-hidden flex flex-col justify-between min-h-96">
+              <!-- Map Top Bar -->
+              <div class="px-gutter-md py-3 bg-dark-surface-container-high border-b border-dark-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-electric-blue text-title-lg" aria-hidden="true">explore</span>
+                  <span id="map-corridor-title" class="font-headline text-title-md text-dark-on-surface">Mumbai Airport → Pune Koregaon Park</span>
+                </div>
+                <div class="flex items-center gap-gutter-xs">
+                  <button id="pin-mode-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-1 rounded bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-dark-primary hover:border-dark-primary">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_location_alt</span>
+                    <span>Drop Pin on Map</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Interactive SVG Vector Map Canvas -->
+              <div class="relative flex-1 bg-dark-surface-container-lowest p-gutter-md flex items-center justify-center overflow-hidden">
+                <svg id="route-map-svg" viewBox="0 0 720 380" class="w-full h-auto max-h-96 select-none" role="img" aria-label="Interactive highway route map showing primary and alternative road paths">
+                  <!-- Subtle Map Grid -->
+                  <defs>
+                    <pattern id="map-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1B2025" stroke-width="1"></path>
+                    </pattern>
+                  </defs>
+                  <rect width="720" height="380" fill="url(#map-grid)"></rect>
+
+                  <!-- Terrain & Coastline Contour -->
+                  <path d="M0 90 C 90 120, 120 210, 85 380 L 0 380 Z" fill="#171C21" opacity="0.75"></path>
+                  <path d="M220 40 C 310 120, 390 180, 520 340" stroke="#252A30" stroke-width="14" stroke-linecap="round" fill="none"></path>
+
+                  <!-- Alternative Route Path (Clickable) -->
+                  <g id="alt-route-group" class="cursor-pointer">
+                    <path id="alt-route-path" d="M 135 125 C 210 65, 410 75, 585 255" stroke="#88929D" stroke-width="4" stroke-dasharray="8 6" fill="none"></path>
+                    <rect x="310" y="64" width="136" height="28" rx="6" fill="#1B2025" stroke="#3E4852"></rect>
+                    <text id="alt-route-label" x="378" y="82" text-anchor="middle" fill="#BEC7D3" font-family="Spline Sans Mono, monospace" font-size="11">Alt · 166 km · 3h 15m</text>
+                  </g>
+
+                  <!-- Primary Highway Route Path (Clickable) -->
+                  <g id="primary-route-group" class="cursor-pointer">
+                    <path id="primary-route-glow" d="M 135 125 C 230 190, 410 245, 585 255" stroke="#00A8FF" stroke-width="10" stroke-opacity="0.22" stroke-linecap="round" fill="none"></path>
+                    <path id="primary-route-path" d="M 135 125 C 230 190, 410 245, 585 255" stroke="#00A8FF" stroke-width="4" stroke-linecap="round" fill="none"></path>
+                    <rect x="285" y="206" width="150" height="28" rx="6" fill="#002B45" stroke="#00A8FF"></rect>
+                    <text id="primary-route-label" x="360" y="224" text-anchor="middle" fill="#95CCFF" font-family="Spline Sans Mono, monospace" font-size="11">Expressway · 148 km</text>
+                  </g>
+
+                  <!-- Waypoint / Toll Plaza Marker -->
+                  <circle cx="350" cy="212" r="5" fill="#DEE3EA" stroke="#0F1419" stroke-width="2"></circle>
+                  <text x="350" y="198" text-anchor="middle" fill="#88929D" font-family="Instrument Sans, sans-serif" font-size="11">Khalapur Toll Plaza</text>
+
+                  <!-- Pickup Pin -->
+                  <g id="pickup-pin" transform="translate(135, 125)">
+                    <circle r="14" fill="#00A8FF" fill-opacity="0.22"></circle>
+                    <circle r="7" fill="#00A8FF" stroke="#DEE3EA" stroke-width="2"></circle>
+                    <rect x="-56" y="-36" width="112" height="22" rx="4" fill="#171C21" stroke="#3E4852"></rect>
+                    <text id="pickup-pin-text" x="0" y="-21" text-anchor="middle" fill="#DEE3EA" font-family="Instrument Sans, sans-serif" font-size="11" font-weight="600">Pickup: Mumbai</text>
+                  </g>
+
+                  <!-- Drop Pin -->
+                  <g id="drop-pin" transform="translate(585, 255)">
+                    <circle r="14" fill="#95CCFF" fill-opacity="0.22"></circle>
+                    <circle r="7" fill="#95CCFF" stroke="#0F1419" stroke-width="2"></circle>
+                    <rect x="-54" y="14" width="108" height="22" rx="4" fill="#171C21" stroke="#3E4852"></rect>
+                    <text id="drop-pin-text" x="0" y="29" text-anchor="middle" fill="#DEE3EA" font-family="Instrument Sans, sans-serif" font-size="11" font-weight="600">Drop: Pune</text>
+                  </g>
+                </svg>
+
+                <!-- Pin-drop helper banner (hidden until active) -->
+                <div id="pin-mode-banner" class="hidden absolute top-3 left-3 right-3 rounded bg-dark-secondary-container text-dark-on-secondary-container px-gutter-md py-2 flex items-center justify-between gap-gutter-sm">
+                  <span class="font-body text-body-md">Click anywhere on the map to adjust your destination pin and recalculate road distance.</span>
+                  <button id="pin-mode-close" type="button" class="font-label text-label-sm underline">Done</button>
+                </div>
+              </div>
+
+              <!-- Route Options Selector Footer -->
+              <div class="p-gutter-md bg-dark-surface-container border-t border-dark-outline-variant grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <button id="select-route-primary" type="button" class="text-left rounded bg-dark-surface-container-high border border-electric-blue p-gutter-sm flex items-center justify-between gap-gutter-sm">
+                  <div>
+                    <span class="font-label text-label-sm text-dark-primary block">Fastest Highway Route</span>
+                    <span id="route-opt-1-name" class="font-body text-body-md text-dark-on-surface">Via Yashwantrao Chavan Expy</span>
+                  </div>
+                  <div class="text-right">
+                    <span id="route-opt-1-km" class="font-mono text-mono-md text-dark-primary tabular-nums block">148 km</span>
+                    <span id="route-opt-1-time" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">2h 45m</span>
+                  </div>
+                </button>
+                <button id="select-route-alt" type="button" class="text-left rounded bg-dark-surface-container-low border border-dark-outline-variant hover:border-dark-primary p-gutter-sm flex items-center justify-between gap-gutter-sm">
+                  <div>
+                    <span class="font-label text-label-sm text-dark-on-surface-variant block">Alternative Route</span>
+                    <span id="route-opt-2-name" class="font-body text-body-md text-dark-on-surface">Via Old Highway (NH48)</span>
+                  </div>
+                  <div class="text-right">
+                    <span id="route-opt-2-km" class="font-mono text-mono-md text-dark-on-surface tabular-nums block">166 km</span>
+                    <span id="route-opt-2-time" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">3h 15m</span>
+                  </div>
+                </button>
+              </div>
+            </div>
+
+            <!-- Right: Trip & Address Controls -->
+            <div class="lg:col-span-5 rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm border-b border-dark-outline-variant pb-gutter-md">
+                  <h2 class="font-headline text-headline-md text-dark-on-surface">Trip Parameters</h2>
+                  <div role="group" aria-label="Journey Type" class="inline-flex rounded-full bg-dark-surface-container-lowest p-1 border border-dark-outline-variant">
+                    <button type="button" data-trip-type="oneway" class="trip-type-btn px-gutter-md py-1 rounded-full font-label text-label-sm bg-dark-primary-container text-dark-on-primary-container">One Way</button>
+                    <button type="button" data-trip-type="roundtrip" class="trip-type-btn px-gutter-md py-1 rounded-full font-label text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface">Round Trip</button>
+                  </div>
+                </div>
+
+                <!-- Pickup + Swap + Drop -->
+                <div class="flex flex-col gap-gutter-sm">
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-dark-on-surface">Pickup address</span>
+                    <div class="relative flex items-center">
+                      <span class="material-symbols-outlined absolute left-3 text-electric-blue text-title-lg pointer-events-none" aria-hidden="true">trip_origin</span>
+                      <input id="pickup-input" type="text" list="places-list" value="Mumbai Chhatrapati Shivaji International Airport" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant pl-10 pr-gutter-md py-2.5 font-body text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+                    </div>
+                  </label>
+
+                  <div class="flex justify-end -my-1">
+                    <button id="swap-locations-btn" type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Swap pickup and destination" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface hover:border-dark-primary hover:text-dark-primary transition-colors duration-state-change">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">swap_vert</span>
+                    </button>
+                  </div>
+
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-dark-on-surface">Destination address</span>
+                    <div class="relative flex items-center">
+                      <span class="material-symbols-outlined absolute left-3 text-dark-primary text-title-lg pointer-events-none" aria-hidden="true">location_on</span>
+                      <input id="drop-input" type="text" list="places-list" value="Pune Koregaon Park, Maharashtra" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant pl-10 pr-gutter-md py-2.5 font-body text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+                    </div>
+                  </label>
+
+                  <datalist id="places-list">
+                    <option value="Mumbai Chhatrapati Shivaji International Airport"></option>
+                    <option value="Pune Koregaon Park, Maharashtra"></option>
+                    <option value="Nashik Panchavati, Maharashtra"></option>
+                    <option value="Shirdi Sai Baba Temple Gate, Maharashtra"></option>
+                    <option value="Goa Panaji Bus Terminal"></option>
+                  </datalist>
+                </div>
+
+                <!-- Dates -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-dark-on-surface">Journey date</span>
+                    <input id="start-date" type="date" min="2026-12-14" value="2026-12-18" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2 font-mono text-mono-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+                  </label>
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-dark-on-surface">Return date</span>
+                    <input id="end-date" type="date" min="2026-12-14" value="2026-12-19" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2 font-mono text-mono-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+                  </label>
+                </div>
+
+                <div id="date-error" class="hidden rounded bg-dark-error-container text-dark-on-error-container px-gutter-md py-2 font-body text-body-md" role="alert">
+                  Return date cannot be earlier than the journey start date.
+                </div>
+
+                <!-- Filters: Vehicle Type & Fuel -->
+                <div class="flex flex-col gap-gutter-sm pt-gutter-xs border-t border-dark-outline-variant">
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                    <span class="font-label text-label-sm uppercase tracking-wider text-dark-on-surface-variant">Category</span>
+                    <div class="flex items-center gap-gutter-xs">
+                      <button type="button" data-filter-cat="all" class="filter-cat-btn px-gutter-sm py-1 rounded bg-dark-secondary-container text-dark-on-secondary-container font-label text-label-sm">All (14)</button>
+                      <button type="button" data-filter-cat="car" class="filter-cat-btn px-gutter-sm py-1 rounded bg-dark-surface-container-high text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm">Cars (11)</button>
+                      <button type="button" data-filter-cat="bus" class="filter-cat-btn px-gutter-sm py-1 rounded bg-dark-surface-container-high text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm">Buses (3)</button>
+                    </div>
+                  </div>
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                    <span class="font-label text-label-sm uppercase tracking-wider text-dark-on-surface-variant">Fuel Filter</span>
+                    <div class="flex items-center gap-gutter-xs">
+                      <button type="button" data-filter-fuel="all" class="filter-fuel-btn px-gutter-sm py-1 rounded bg-dark-secondary-container text-dark-on-secondary-container font-label text-label-sm">All</button>
+                      <button type="button" data-filter-fuel="Petrol" class="filter-fuel-btn px-gutter-sm py-1 rounded bg-dark-surface-container-high text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm">Petrol</button>
+                      <button type="button" data-filter-fuel="CNG" class="filter-fuel-btn px-gutter-sm py-1 rounded bg-dark-surface-container-high text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm">CNG</button>
+                      <button type="button" data-filter-fuel="Diesel" class="filter-fuel-btn px-gutter-sm py-1 rounded bg-dark-surface-container-high text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm">Diesel</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <button id="apply-route-btn" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:bg-dark-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">alt_route</span>
+                <span>Update Route &amp; Recalculate Fares</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Vehicle Selection Grid + Sticky Live Fare Summary -->
+      <section id="vehicle-results" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <!-- Left: Filtered Vehicles Grid -->
+          <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <div>
+                <h2 class="font-headline text-headline-md text-dark-on-surface">Available Fleet for Your Route</h2>
+                <p id="results-count-text" class="font-body text-body-md text-dark-on-surface-variant">Showing 14 vehicles · Actual road distance pricing</p>
+              </div>
+              <span class="font-mono text-mono-sm text-dark-primary bg-dark-surface-container px-gutter-sm py-1 rounded border border-dark-outline-variant tabular-nums">
+                Active Route: <span id="active-km-badge">148 km</span>
+              </span>
+            </div>
+
+            <div id="fleet-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+
+          <!-- Right: Live Selected Vehicle & Fare Breakdown -->
+          <aside id="fare-summary" class="lg:col-span-4 lg:sticky lg:top-24 rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="border-b border-dark-outline-variant pb-gutter-md">
+              <span class="font-label text-label-sm uppercase tracking-wider text-dark-primary">Live Fare Estimate</span>
+              <h2 id="summary-vehicle" class="font-headline text-headline-md text-dark-on-surface mt-gutter-xs">Innova Crysta (Diesel)</h2>
+              <p id="summary-route" class="font-body text-body-md text-dark-on-surface-variant mt-gutter-xs">Mumbai → Pune · One Way</p>
+            </div>
+
+            <dl class="flex flex-col gap-gutter-sm font-body text-body-md">
+              <div class="flex justify-between">
+                <dt class="text-dark-on-surface-variant">Chargeable Distance (<span id="summary-days">2 days</span>)</dt>
+                <dd id="summary-km" class="font-mono text-dark-on-surface tabular-nums">200 km</dd>
+              </div>
+              <div class="flex justify-between">
+                <dt class="text-dark-on-surface-variant">Base Fare (<span id="summary-rate">₹20/km</span>)</dt>
+                <dd id="summary-base" class="font-mono text-dark-on-surface tabular-nums">₹4,000</dd>
+              </div>
+              <div class="flex justify-between">
+                <dt class="text-dark-on-surface-variant">Driver Allowance</dt>
+                <dd id="summary-driver" class="font-mono text-dark-on-surface tabular-nums">₹800</dd>
+              </div>
+              <div class="flex justify-between">
+                <dt class="text-dark-on-surface-variant">Highway Tolls</dt>
+                <dd id="summary-tolls" class="font-mono text-dark-on-surface tabular-nums">₹420</dd>
+              </div>
+              <div class="flex justify-between">
+                <dt class="text-dark-on-surface-variant">Parking Charges</dt>
+                <dd id="summary-parking" class="font-mono text-dark-on-surface tabular-nums">₹150</dd>
+              </div>
+              <div class="flex justify-between">
+                <dt class="text-dark-on-surface-variant">GST (5%)</dt>
+                <dd id="summary-tax" class="font-mono text-dark-on-surface tabular-nums">₹269</dd>
+              </div>
+            </dl>
+
+            <div class="pt-gutter-md border-t border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <div>
+                <span class="font-label text-label-lg text-dark-on-surface block">Estimated Total</span>
+                <span class="font-body text-label-sm text-dark-on-surface-variant">Confirmed after OTP &amp; dispatch</span>
+              </div>
+              <span id="summary-total" class="font-mono text-headline-md text-dark-primary tabular-nums">₹5,639</span>
+            </div>
+
+            <button id="proceed-confirm-btn" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:bg-dark-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">verified_user</span>
+              <span>Proceed to Verify &amp; Book</span>
+            </button>
+
+            <div id="proceed-toast" class="hidden rounded bg-dark-secondary-container text-dark-on-secondary-container px-gutter-md py-2 font-body text-body-md" role="status">
+              Vehicle locked in session. Ready for Gmail &amp; Mobile OTP verification.
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer id="contact" class="bg-dark-surface-container-lowest border-t border-dark-outline-variant py-12">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 md:grid-cols-4 gap-gutter-xl">
+        <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-xs">
+            <span class="font-headline text-title-lg text-dark-on-surface">TECHX TRAVELS</span>
+            <span class="px-gutter-xs py-0.5 rounded-sm bg-dark-secondary-container text-dark-on-secondary-container font-mono text-mono-sm">Y5&#39;S</span>
+          </div>
+          <p class="font-body text-body-md text-dark-on-surface-variant max-w-prose">
+            Your Journey. Our Responsibility. Intercity SUVs, sedans, and luxury AC coaches with transparent road-distance pricing.
+          </p>
+        </div>
+        <div>
+          <h3 class="font-headline text-title-md text-dark-on-surface mb-gutter-sm">Dispatch &amp; Support</h3>
+          <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-dark-on-surface-variant">
+            <li>Phone: Configured Company Hotline</li>
+            <li>Email: Configured Support Email</li>
+            <li>WhatsApp: 24/7 Enquiry Desk</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-headline text-title-md text-dark-on-surface mb-gutter-sm">Portals</h3>
+          <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-dark-on-surface-variant">
+            <li><a href="../home/TechxTravelsHome.html" class="hover:text-dark-primary">Home &amp; Overview</a></li>
+            <li><a href="#route-workspace" class="hover:text-dark-primary">Route Map</a></li>
+            <li><a href="#fare-summary" class="hover:text-dark-primary">Fare Breakdown</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script data-stitch-original-script="43305ff176e02344===../../images/car_sedan_fleet.jpg|||43305ff176e02344===../../images/car_sedan_fleet.jpg|||43305ff176e02344===../../images/car_sedan_fleet.jpg|||43305ff176e02344===../../images/car_sedan_fleet.jpg|||f024a3ea941d650c===../../images/car_suv_fleet.jpg|||f024a3ea941d650c===../../images/car_suv_fleet.jpg|||f024a3ea941d650c===../../images/car_suv_fleet.jpg|||f024a3ea941d650c===../../images/car_suv_fleet.jpg|||f024a3ea941d650c===../../images/car_suv_fleet.jpg|||f024a3ea941d650c===../../images/car_suv_fleet.jpg|||f024a3ea941d650c===../../images/car_suv_fleet.jpg|||37adce45049a3c9a===../../images/bus_luxury_coach.jpg|||37adce45049a3c9a===../../images/bus_luxury_coach.jpg|||37adce45049a3c9a===../../images/bus_luxury_coach.jpg">
+    (function () {
+      const CORRIDORS = {
+        'mumbai-pune': {
+          pickup: 'Mumbai Chhatrapati Shivaji International Airport',
+          drop: 'Pune Koregaon Park, Maharashtra',
+          shortPickup: 'Mumbai',
+          shortDrop: 'Pune',
+          primary: { name: 'Via Yashwantrao Chavan Expy', km: 148, time: '2h 45m', tolls: 420 },
+          alt: { name: 'Via Old Highway (NH48)', km: 166, time: '3h 15m', tolls: 290 }
+        },
+        'mumbai-nashik': {
+          pickup: 'Mumbai Chhatrapati Shivaji International Airport',
+          drop: 'Nashik Panchavati, Maharashtra',
+          shortPickup: 'Mumbai',
+          shortDrop: 'Nashik',
+          primary: { name: 'Via Samruddhi / NH160', km: 168, time: '3h 10m', tolls: 310 },
+          alt: { name: 'Via Kasara Ghat Bypass', km: 184, time: '3h 45m', tolls: 240 }
+        },
+        'pune-shirdi': {
+          pickup: 'Pune Koregaon Park, Maharashtra',
+          drop: 'Shirdi Sai Baba Temple Gate, Maharashtra',
+          shortPickup: 'Pune',
+          shortDrop: 'Shirdi',
+          primary: { name: 'Via NH60 Sangamner Route', km: 186, time: '3h 50m', tolls: 280 },
+          alt: { name: 'Via Ahmednagar Highway', km: 204, time: '4h 20m', tolls: 220 }
+        },
+        'mumbai-goa': {
+          pickup: 'Mumbai Chhatrapati Shivaji International Airport',
+          drop: 'Goa Panaji Bus Terminal',
+          shortPickup: 'Mumbai',
+          shortDrop: 'Goa',
+          primary: { name: 'Via Pune–Kolhapur NH48', km: 585, time: '10h 30m', tolls: 980 },
+          alt: { name: 'Via Konkan Coastal NH66', km: 552, time: '11h 45m', tolls: 410 }
+        }
+      };
+
+      const VEHICLES = [
+        { id: 'swift', name: 'Swift', category: 'car', typeLabel: '5-Seater Hatchback', seats: 4, bags: 2, ac: 'AC', fuels: ['Petrol', 'CNG'], rate: 12, minKm: 100, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCdm_OTY9ADxK4wHU3Ac_N_pERHUtVIyiKWOjkbBvkZIj9PZZFnDhHQI-_0yG_6nmMeODkFhbfqkLgbZWPdT8w8ZPHuk9sOgLTLisSr_eEzIgq6Y7azdxvIWeoKYBNqfavJmpsxoDZfWuREyEI7trLMOQCrKzKkjKRrkbEIrbXLmHCkgZELV0E50jomcYSSWXcaPbaZOtXs3zrTvxWErNGE946_XD7jjIYTPVIngFXsUX9Bm0PE7P0T' },
+        { id: 'aura', name: 'Aura', category: 'car', typeLabel: '5-Seater Compact Sedan', seats: 4, bags: 3, ac: 'AC', fuels: ['Petrol', 'CNG'], rate: 13, minKm: 100, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCdm_OTY9ADxK4wHU3Ac_N_pERHUtVIyiKWOjkbBvkZIj9PZZFnDhHQI-_0yG_6nmMeODkFhbfqkLgbZWPdT8w8ZPHuk9sOgLTLisSr_eEzIgq6Y7azdxvIWeoKYBNqfavJmpsxoDZfWuREyEI7trLMOQCrKzKkjKRrkbEIrbXLmHCkgZELV0E50jomcYSSWXcaPbaZOtXs3zrTvxWErNGE946_XD7jjIYTPVIngFXsUX9Bm0PE7P0T' },
+        { id: 'punch', name: 'Punch', category: 'car', typeLabel: '5-Seater Micro-SUV', seats: 5, bags: 2, ac: 'AC', fuels: ['Petrol', 'CNG'], rate: 13, minKm: 100, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCdm_OTY9ADxK4wHU3Ac_N_pERHUtVIyiKWOjkbBvkZIj9PZZFnDhHQI-_0yG_6nmMeODkFhbfqkLgbZWPdT8w8ZPHuk9sOgLTLisSr_eEzIgq6Y7azdxvIWeoKYBNqfavJmpsxoDZfWuREyEI7trLMOQCrKzKkjKRrkbEIrbXLmHCkgZELV0E50jomcYSSWXcaPbaZOtXs3zrTvxWErNGE946_XD7jjIYTPVIngFXsUX9Bm0PE7P0T' },
+        { id: 'sonet', name: 'Kia Sonet', category: 'car', typeLabel: '5-Seater Compact SUV', seats: 5, bags: 3, ac: 'Auto AC', fuels: ['Petrol', 'Diesel'], rate: 15, minKm: 120, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCdm_OTY9ADxK4wHU3Ac_N_pERHUtVIyiKWOjkbBvkZIj9PZZFnDhHQI-_0yG_6nmMeODkFhbfqkLgbZWPdT8w8ZPHuk9sOgLTLisSr_eEzIgq6Y7azdxvIWeoKYBNqfavJmpsxoDZfWuREyEI7trLMOQCrKzKkjKRrkbEIrbXLmHCkgZELV0E50jomcYSSWXcaPbaZOtXs3zrTvxWErNGE946_XD7jjIYTPVIngFXsUX9Bm0PE7P0T' },
+        { id: 'creta', name: 'Creta', category: 'car', typeLabel: '5-Seater SUV', seats: 5, bags: 4, ac: 'Dual-Zone AC', fuels: ['Petrol', 'Diesel'], rate: 16, minKm: 120, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCu_ejbZUTHxhA_GQ0OLoYaDEQoSp-7Bzlr2UFtxuSa9PwPa5tLBZhKLTWyreuPP_HNC6RHZr8-lR3kYZZrlgegIEzLvCxfJp1r0Rg7kahRfP7xiPGwcQuf7ISE6BHOBalcVS3btFCNNBDYGPbFewtORe19Rr_5eGnMIvdOgXTL7VRR0vmlEG1U5XQtU_E-6oTqA75sp_r3YqA-TK6CnLj80-AzfmKY62BCzOtKAylbRgYpq3WyKQ' },
+        { id: 'ertiga', name: 'Ertiga', category: 'car', typeLabel: '7-Seater MPV', seats: 7, bags: 3, ac: 'Rear AC', fuels: ['Petrol', 'CNG'], rate: 15, minKm: 150, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCu_ejbZUTHxhA_GQ0OLoYaDEQoSp-7Bzlr2UFtxuSa9PwPa5tLBZhKLTWyreuPP_HNC6RHZr8-lR3kYZZrlgegIEzLvCxfJp1r0Rg7kahRfP7xiPGwcQuf7ISE6BHOBalcVS3btFCNNBDYGPbFewtORe19Rr_5eGnMIvdOgXTL7VRR0vmlEG1U5XQtU_E-6oTqA75sp_r3YqA-TK6CnLj80-AzfmKY62BCzOtKAylbRgYpq3WyKQ' },
+        { id: 'xl6', name: 'XL6', category: 'car', typeLabel: '6-Seater Captain MPV', seats: 6, bags: 3, ac: 'Auto AC', fuels: ['Petrol', 'CNG'], rate: 17, minKm: 150, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCu_ejbZUTHxhA_GQ0OLoYaDEQoSp-7Bzlr2UFtxuSa9PwPa5tLBZhKLTWyreuPP_HNC6RHZr8-lR3kYZZrlgegIEzLvCxfJp1r0Rg7kahRfP7xiPGwcQuf7ISE6BHOBalcVS3btFCNNBDYGPbFewtORe19Rr_5eGnMIvdOgXTL7VRR0vmlEG1U5XQtU_E-6oTqA75sp_r3YqA-TK6CnLj80-AzfmKY62BCzOtKAylbRgYpq3WyKQ' },
+        { id: 'innova', name: 'Innova Crysta', category: 'car', typeLabel: '7-Seater Executive MPV', seats: 7, bags: 4, ac: 'Dual AC', fuels: ['Diesel'], rate: 20, minKm: 200, bookedUntil: '19 Dec', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCu_ejbZUTHxhA_GQ0OLoYaDEQoSp-7Bzlr2UFtxuSa9PwPa5tLBZhKLTWyreuPP_HNC6RHZr8-lR3kYZZrlgegIEzLvCxfJp1r0Rg7kahRfP7xiPGwcQuf7ISE6BHOBalcVS3btFCNNBDYGPbFewtORe19Rr_5eGnMIvdOgXTL7VRR0vmlEG1U5XQtU_E-6oTqA75sp_r3YqA-TK6CnLj80-AzfmKY62BCzOtKAylbRgYpq3WyKQ' },
+        { id: 'xuv500', name: 'XUV500', category: 'car', typeLabel: '7-Seater SUV', seats: 7, bags: 4, ac: 'Dual AC', fuels: ['Diesel'], rate: 19, minKm: 180, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCu_ejbZUTHxhA_GQ0OLoYaDEQoSp-7Bzlr2UFtxuSa9PwPa5tLBZhKLTWyreuPP_HNC6RHZr8-lR3kYZZrlgegIEzLvCxfJp1r0Rg7kahRfP7xiPGwcQuf7ISE6BHOBalcVS3btFCNNBDYGPbFewtORe19Rr_5eGnMIvdOgXTL7VRR0vmlEG1U5XQtU_E-6oTqA75sp_r3YqA-TK6CnLj80-AzfmKY62BCzOtKAylbRgYpq3WyKQ' },
+        { id: 'xuv700', name: 'XUV700', category: 'car', typeLabel: '7-Seater Luxury SUV', seats: 7, bags: 4, ac: 'Dual-Zone AC', fuels: ['Petrol', 'Diesel'], rate: 23, minKm: 200, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCu_ejbZUTHxhA_GQ0OLoYaDEQoSp-7Bzlr2UFtxuSa9PwPa5tLBZhKLTWyreuPP_HNC6RHZr8-lR3kYZZrlgegIEzLvCxfJp1r0Rg7kahRfP7xiPGwcQuf7ISE6BHOBalcVS3btFCNNBDYGPbFewtORe19Rr_5eGnMIvdOgXTL7VRR0vmlEG1U5XQtU_E-6oTqA75sp_r3YqA-TK6CnLj80-AzfmKY62BCzOtKAylbRgYpq3WyKQ' },
+        { id: 'scorpio', name: 'Scorpio', category: 'car', typeLabel: '7-Seater Highway SUV', seats: 7, bags: 4, ac: 'Rear AC', fuels: ['Diesel'], rate: 18, minKm: 180, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCu_ejbZUTHxhA_GQ0OLoYaDEQoSp-7Bzlr2UFtxuSa9PwPa5tLBZhKLTWyreuPP_HNC6RHZr8-lR3kYZZrlgegIEzLvCxfJp1r0Rg7kahRfP7xiPGwcQuf7ISE6BHOBalcVS3btFCNNBDYGPbFewtORe19Rr_5eGnMIvdOgXTL7VRR0vmlEG1U5XQtU_E-6oTqA75sp_r3YqA-TK6CnLj80-AzfmKY62BCzOtKAylbRgYpq3WyKQ' },
+        { id: 'bus32', name: '32 Seater Coach', category: 'bus', typeLabel: '32-Seater AC Bus', seats: 32, bags: 32, ac: 'Full Roof AC', fuels: ['Diesel'], rate: 38, minKm: 250, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCBivh00J-Qe6N-7HNfOCblm6NqCiFAskwmV1pHzWN9EKuXEVojyi7xE0PpEEP2ZmkOHhSiFRcBWRmHLph53PEvpvFwIP2kVeeRL_oBhZMgyF4KpJer-4DRZEwiHxO30IRwJy3-Cj7Vh2TvJk1C2avrxjVFbVFfaL5cmLIpVw-ekakLBarPTuGaJAPusC85BpZhAYCzPqsKjgJTwEQ8sp7NQznQgeD7bptaAY60LbU0daLIzv4LsAXkCw' },
+        { id: 'bus40', name: '40 Seater Coach', category: 'bus', typeLabel: '40-Seater Luxury Bus', seats: 40, bags: 40, ac: 'Full Roof AC', fuels: ['Diesel'], rate: 45, minKm: 250, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCBivh00J-Qe6N-7HNfOCblm6NqCiFAskwmV1pHzWN9EKuXEVojyi7xE0PpEEP2ZmkOHhSiFRcBWRmHLph53PEvpvFwIP2kVeeRL_oBhZMgyF4KpJer-4DRZEwiHxO30IRwJy3-Cj7Vh2TvJk1C2avrxjVFbVFfaL5cmLIpVw-ekakLBarPTuGaJAPusC85BpZhAYCzPqsKjgJTwEQ8sp7NQznQgeD7bptaAY60LbU0daLIzv4LsAXkCw' },
+        { id: 'bus42', name: '42 Seater Coach', category: 'bus', typeLabel: '42-Seater Executive Bus', seats: 42, bags: 42, ac: 'Full Roof AC', fuels: ['Diesel'], rate: 48, minKm: 250, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCBivh00J-Qe6N-7HNfOCblm6NqCiFAskwmV1pHzWN9EKuXEVojyi7xE0PpEEP2ZmkOHhSiFRcBWRmHLph53PEvpvFwIP2kVeeRL_oBhZMgyF4KpJer-4DRZEwiHxO30IRwJy3-Cj7Vh2TvJk1C2avrxjVFbVFfaL5cmLIpVw-ekakLBarPTuGaJAPusC85BpZhAYCzPqsKjgJTwEQ8sp7NQznQgeD7bptaAY60LbU0daLIzv4LsAXkCw' }
+      ];
+
+      let state = {
+        corridorKey: 'mumbai-pune',
+        routeVariant: 'primary',
+        tripType: 'oneway',
+        days: 2,
+        filterCat: 'all',
+        filterFuel: 'all',
+        selectedId: 'xuv700',
+        selectedFuel: { swift: 'Petrol', aura: 'Petrol', punch: 'Petrol', sonet: 'Petrol', creta: 'Petrol', ertiga: 'Petrol', xl6: 'Petrol', innova: 'Diesel', xuv500: 'Diesel', xuv700: 'Diesel', scorpio: 'Diesel', bus32: 'Diesel', bus40: 'Diesel', bus42: 'Diesel' },
+        pinMode: false
+      };
+
+      const fmt = (n) => '₹' + Math.round(n).toLocaleString('en-IN');
+
+      function activeRoute() {
+        const c = CORRIDORS[state.corridorKey];
+        return state.routeVariant === 'primary' ? c.primary : c.alt;
+      }
+
+      function computeFare(v) {
+        const r = activeRoute();
+        const rawKm = state.tripType === 'roundtrip' ? r.km * 2 : r.km;
+        const chargeableKm = Math.max(rawKm, v.minKm);
+        const base = chargeableKm * v.rate;
+        const driver = (v.category === 'bus' ? 1000 : 400) * state.days;
+        const tolls = state.tripType === 'roundtrip' ? r.tolls * 2 : r.tolls;
+        const parking = v.category === 'bus' ? 400 : 150;
+        const tax = (base + driver + tolls + parking) * 0.05;
+        return { chargeableKm, base, driver, tolls, parking, tax, total: base + driver + tolls + parking + tax };
+      }
+
+      function syncMapUI() {
+        const c = CORRIDORS[state.corridorKey];
+        const r = activeRoute();
+        document.getElementById('map-corridor-title').textContent = `${c.shortPickup} → ${c.shortDrop} (${r.km} km · ${r.time})`;
+        document.getElementById('pickup-pin-text').textContent = `Pickup: ${c.shortPickup}`;
+        document.getElementById('drop-pin-text').textContent = `Drop: ${c.shortDrop}`;
+        document.getElementById('route-opt-1-name').textContent = c.primary.name;
+        document.getElementById('route-opt-1-km').textContent = `${c.primary.km} km`;
+        document.getElementById('route-opt-1-time').textContent = c.primary.time;
+        document.getElementById('route-opt-2-name').textContent = c.alt.name;
+        document.getElementById('route-opt-2-km').textContent = `${c.alt.km} km`;
+        document.getElementById('route-opt-2-time').textContent = c.alt.time;
+        document.getElementById('primary-route-label').textContent = `Primary · ${c.primary.km} km`;
+        document.getElementById('alt-route-label').textContent = `Alt · ${c.alt.km} km · ${c.alt.time}`;
+        document.getElementById('active-km-badge').textContent = `${r.km} km`;
+
+        const pBtn = document.getElementById('select-route-primary');
+        const aBtn = document.getElementById('select-route-alt');
+        const pPath = document.getElementById('primary-route-path');
+        const aPath = document.getElementById('alt-route-path');
+        if (state.routeVariant === 'primary') {
+          pBtn.className = 'text-left rounded bg-dark-surface-container-high border border-electric-blue p-gutter-sm flex items-center justify-between gap-gutter-sm';
+          aBtn.className = 'text-left rounded bg-dark-surface-container-low border border-dark-outline-variant hover:border-dark-primary p-gutter-sm flex items-center justify-between gap-gutter-sm';
+          pPath.setAttribute('stroke', '#00A8FF');
+          pPath.setAttribute('stroke-dasharray', '');
+          aPath.setAttribute('stroke', '#88929D');
+          aPath.setAttribute('stroke-dasharray', '8 6');
+        } else {
+          aBtn.className = 'text-left rounded bg-dark-surface-container-high border border-electric-blue p-gutter-sm flex items-center justify-between gap-gutter-sm';
+          pBtn.className = 'text-left rounded bg-dark-surface-container-low border border-dark-outline-variant hover:border-dark-primary p-gutter-sm flex items-center justify-between gap-gutter-sm';
+          aPath.setAttribute('stroke', '#00A8FF');
+          aPath.setAttribute('stroke-dasharray', '');
+          pPath.setAttribute('stroke', '#88929D');
+          pPath.setAttribute('stroke-dasharray', '8 6');
+        }
+      }
+
+      function renderFleet() {
+        const grid = document.getElementById('fleet-grid');
+        const filtered = VEHICLES.filter((v) => {
+          const catOk = state.filterCat === 'all' || v.category === state.filterCat;
+          const fuelOk = state.filterFuel === 'all' || v.fuels.includes(state.filterFuel);
+          return catOk && fuelOk;
+        });
+
+        document.getElementById('results-count-text').textContent = `Showing ${filtered.length} ${filtered.length === 1 ? 'vehicle' : 'vehicles'} · Actual road distance pricing`;
+        grid.innerHTML = '';
+
+        filtered.forEach((v) => {
+          const f = computeFare(v);
+          const isBooked = Boolean(v.bookedUntil);
+          const isSelected = !isBooked && state.selectedId === v.id;
+          const activeFuel = state.selectedFuel[v.id] || v.fuels[0];
+          const card = document.createElement('article');
+          card.setAttribute('data-component-id', 'card-action');
+          card.setAttribute('data-component-type', 'card');
+          card.setAttribute('data-component-variant', 'action');
+          card.className = 'rounded-md bg-dark-surface-container border overflow-hidden flex flex-col justify-between transition-colors duration-state-change ' + (isSelected ? 'border-electric-blue ring-1 ring-electric-blue' : 'border-dark-outline-variant hover:border-dark-primary') + (isBooked ? ' opacity-75' : '');
+
+          const fuelBtns = v.fuels.map((fuel) => {
+            const active = fuel === activeFuel;
+            return `<button type="button" data-fuel-vehicle="${v.id}" data-fuel="${fuel}" ${isBooked ? 'disabled' : ''} class="px-gutter-sm py-1 rounded-full font-label text-label-sm ${active ? 'bg-dark-secondary-container text-dark-on-secondary-container' : 'bg-dark-surface-container-high text-dark-on-surface-variant hover:text-dark-on-surface'}">${fuel}</button>`;
+          }).join('');
+
+          card.innerHTML = `
+            <div>
+              <div class="relative h-40 overflow-hidden bg-dark-surface-container-lowest">
+                <img src="${v.img}" alt="${v.name}" class="w-full h-full object-cover">
+                ${isBooked ? `<span class="absolute top-3 right-3 px-gutter-sm py-1 rounded-full bg-dark-error-container text-dark-on-error-container font-label text-label-sm">Not Available · Booked until ${v.bookedUntil}</span>` : ''}
+              </div>
+              <header class="p-gutter-lg pb-gutter-md flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <span class="font-label text-label-sm uppercase tracking-wider text-dark-primary" data-design-text-token="label-sm">${v.typeLabel}</span>
+                  <h3 class="font-headline text-title-lg text-dark-on-surface mt-gutter-xs" data-design-text-token="title-lg">${v.name}</h3>
+                  <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">${v.seats} Seats · ${v.bags} Bags · ${v.ac}</p>
+                </div>
+                <span class="font-mono text-mono-md text-dark-primary bg-dark-surface-container-high px-gutter-sm py-gutter-xs rounded tabular-nums">₹${v.rate}/km</span>
+              </header>
+              <div class="px-gutter-lg pb-gutter-md flex flex-col gap-gutter-sm">
+                <div class="flex flex-wrap items-center gap-gutter-xs">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant mr-gutter-xs">Fuel:</span>
+                  ${fuelBtns}
+                </div>
+                <div class="flex items-center justify-between pt-gutter-sm border-t border-dark-outline-variant">
+                  <span class="font-body text-body-md text-dark-on-surface-variant">Est. Fare (min ${v.minKm} km)</span>
+                  <span class="font-mono text-title-lg text-dark-on-surface tabular-nums">${fmt(f.total)}</span>
+                </div>
+              </div>
+            </div>
+            <footer class="p-gutter-lg pt-0">
+              <button type="button" ${isBooked ? 'disabled' : `data-select-vehicle="${v.id}"`} class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded font-label text-label-lg transition-colors duration-state-change ${isBooked ? 'bg-dark-surface-container-highest text-dark-outline cursor-not-allowed' : (isSelected ? 'bg-dark-primary text-dark-on-primary' : 'bg-dark-primary-container text-dark-on-primary-container hover:bg-dark-primary')}">
+                <span data-design-text-token="label-lg">${isBooked ? 'Not Available (Booked)' : (isSelected ? 'Selected Vehicle' : 'Select ' + v.name)}</span>
+              </button>
+            </footer>
+          `;
+          grid.appendChild(card);
+        });
+      }
+
+      function renderSummary() {
+        const v = VEHICLES.find((x) => x.id === state.selectedId) || VEHICLES[7];
+        const c = CORRIDORS[state.corridorKey];
+        const f = computeFare(v);
+        document.getElementById('summary-vehicle').textContent = `${v.name} (${state.selectedFuel[v.id]})`;
+        document.getElementById('summary-route').textContent = `${c.shortPickup} → ${c.shortDrop} · ${state.tripType === 'roundtrip' ? 'Round Trip' : 'One Way'}`;
+        document.getElementById('summary-days').textContent = `${state.days} ${state.days === 1 ? 'day' : 'days'}`;
+        document.getElementById('summary-km').textContent = `${f.chargeableKm} km`;
+        document.getElementById('summary-rate').textContent = `₹${v.rate}/km`;
+        document.getElementById('summary-base').textContent = fmt(f.base);
+        document.getElementById('summary-driver').textContent = fmt(f.driver);
+        document.getElementById('summary-tolls').textContent = fmt(f.tolls);
+        document.getElementById('summary-parking').textContent = fmt(f.parking);
+        document.getElementById('summary-tax').textContent = fmt(f.tax);
+        document.getElementById('summary-total').textContent = fmt(f.total);
+      }
+
+      function refreshAll() {
+        syncMapUI();
+        renderFleet();
+        renderSummary();
+      }
+
+      document.addEventListener('click', (e) => {
+        const corrBtn = e.target.closest('.corridor-btn');
+        if (corrBtn) {
+          state.corridorKey = corrBtn.dataset.corridor;
+          state.routeVariant = 'primary';
+          const c = CORRIDORS[state.corridorKey];
+          document.getElementById('pickup-input').value = c.pickup;
+          document.getElementById('drop-input').value = c.drop;
+          document.querySelectorAll('.corridor-btn').forEach((b) => {
+            const active = b.dataset.corridor === state.corridorKey;
+            b.className = 'corridor-btn px-gutter-sm py-1 rounded-full font-label text-label-sm ' + (active ? 'bg-dark-secondary-container text-dark-on-secondary-container' : 'bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface');
+          });
+          refreshAll();
+          return;
+        }
+
+        const fuelBtn = e.target.closest('[data-fuel-vehicle]');
+        if (fuelBtn) {
+          state.selectedFuel[fuelBtn.dataset.fuelVehicle] = fuelBtn.dataset.fuel;
+          renderFleet();
+          renderSummary();
+          return;
+        }
+
+        const selBtn = e.target.closest('[data-select-vehicle]');
+        if (selBtn) {
+          state.selectedId = selBtn.dataset.selectVehicle;
+          renderFleet();
+          renderSummary();
+          return;
+        }
+
+        const tripBtn = e.target.closest('.trip-type-btn');
+        if (tripBtn) {
+          state.tripType = tripBtn.dataset.tripType;
+          document.querySelectorAll('.trip-type-btn').forEach((b) => {
+            const active = b.dataset.tripType === state.tripType;
+            b.className = 'trip-type-btn px-gutter-md py-1 rounded-full font-label text-label-sm ' + (active ? 'bg-dark-primary-container text-dark-on-primary-container' : 'text-dark-on-surface-variant hover:text-dark-on-surface');
+          });
+          refreshAll();
+          return;
+        }
+
+        const catBtn = e.target.closest('.filter-cat-btn');
+        if (catBtn) {
+          state.filterCat = catBtn.dataset.filterCat;
+          document.querySelectorAll('.filter-cat-btn').forEach((b) => {
+            const active = b.dataset.filterCat === state.filterCat;
+            b.className = 'filter-cat-btn px-gutter-sm py-1 rounded font-label text-label-sm ' + (active ? 'bg-dark-secondary-container text-dark-on-secondary-container' : 'bg-dark-surface-container-high text-dark-on-surface-variant hover:text-dark-on-surface');
+          });
+          renderFleet();
+          return;
+        }
+
+        const fBtn = e.target.closest('.filter-fuel-btn');
+        if (fBtn) {
+          state.filterFuel = fBtn.dataset.filterFuel;
+          document.querySelectorAll('.filter-fuel-btn').forEach((b) => {
+            const active = b.dataset.filterFuel === state.filterFuel;
+            b.className = 'filter-fuel-btn px-gutter-sm py-1 rounded font-label text-label-sm ' + (active ? 'bg-dark-secondary-container text-dark-on-secondary-container' : 'bg-dark-surface-container-high text-dark-on-surface-variant hover:text-dark-on-surface');
+          });
+          renderFleet();
+        }
+      });
+
+      document.getElementById('select-route-primary').addEventListener('click', () => { state.routeVariant = 'primary'; refreshAll(); });
+      document.getElementById('primary-route-group').addEventListener('click', () => { state.routeVariant = 'primary'; refreshAll(); });
+      document.getElementById('select-route-alt').addEventListener('click', () => { state.routeVariant = 'alt'; refreshAll(); });
+      document.getElementById('alt-route-group').addEventListener('click', () => { state.routeVariant = 'alt'; refreshAll(); });
+
+      document.getElementById('swap-locations-btn').addEventListener('click', () => {
+        const p = document.getElementById('pickup-input');
+        const d = document.getElementById('drop-input');
+        const tmp = p.value;
+        p.value = d.value;
+        d.value = tmp;
+      });
+
+      document.getElementById('pin-mode-btn').addEventListener('click', () => {
+        state.pinMode = !state.pinMode;
+        document.getElementById('pin-mode-banner').classList.toggle('hidden', !state.pinMode);
+      });
+      document.getElementById('pin-mode-close').addEventListener('click', () => {
+        state.pinMode = false;
+        document.getElementById('pin-mode-banner').classList.add('hidden');
+      });
+
+      document.getElementById('route-map-svg').addEventListener('click', (e) => {
+        if (!state.pinMode) return;
+        const svg = e.currentTarget;
+        const rect = svg.getBoundingClientRect();
+        const x = Math.max(220, Math.min(640, Math.round(((e.clientX - rect.left) / rect.width) * 720)));
+        const y = Math.max(70, Math.min(320, Math.round(((e.clientY - rect.top) / rect.height) * 380)));
+        document.getElementById('drop-pin').setAttribute('transform', `translate(${x}, ${y})`);
+        document.getElementById('primary-route-path').setAttribute('d', `M 135 125 C 230 190, 410 245, ${x} ${y}`);
+        document.getElementById('primary-route-glow').setAttribute('d', `M 135 125 C 230 190, 410 245, ${x} ${y}`);
+        const newKm = Math.max(85, Math.round(Math.hypot(x - 135, y - 125) * 0.42));
+        CORRIDORS[state.corridorKey].primary.km = newKm;
+        state.routeVariant = 'primary';
+        refreshAll();
+      });
+
+      document.getElementById('apply-route-btn').addEventListener('click', () => {
+        const s = document.getElementById('start-date').value;
+        const end = document.getElementById('end-date').value;
+        const err = document.getElementById('date-error');
+        if (s && end && end < s) {
+          err.classList.remove('hidden');
+          return;
+        }
+        err.classList.add('hidden');
+        if (s && end) {
+          state.days = Math.max(1, Math.round((new Date(end) - new Date(s)) / 86400000) + 1);
+        }
+        refreshAll();
+      });
+
+      document.getElementById('proceed-confirm-btn').addEventListener('click', () => {
+        document.getElementById('proceed-toast').classList.remove('hidden');
+      });
+
+      document.getElementById('motion-toggle').addEventListener('click', (e) => {
+        const root = document.getElementById('app-root');
+        const reduced = root.classList.toggle('reduce-motion');
+        e.currentTarget.setAttribute('aria-pressed', String(reduced));
+      });
+
+      refreshAll();
+    })();
+  </script>
+
+
+</body></html>

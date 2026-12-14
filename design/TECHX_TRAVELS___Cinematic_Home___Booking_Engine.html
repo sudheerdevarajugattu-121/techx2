@@ -1,0 +1,801 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TECHX TRAVELS (Y5&#39;S) — Your Journey. Our Responsibility.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b872fbb91d329345===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'electric-blue': '#00A8FF',
+        'metallic-silver': '#C2C7CE',
+        'success': '#34D399',
+        'on-success': '#003824',
+        'warning': '#FBBF24',
+        'on-warning': '#3D2900',
+        'dark-primary': '#95CCFF',
+        'dark-on-primary': '#003352',
+        'dark-primary-container': '#00A8FF',
+        'dark-on-primary-container': '#002B45',
+        'dark-secondary': '#A4CAF0',
+        'dark-on-secondary': '#013352',
+        'dark-secondary-container': '#214A6A',
+        'dark-on-secondary-container': '#CFE6FF',
+        'dark-tertiary': '#FFB877',
+        'dark-on-tertiary': '#4B2700',
+        'dark-tertiary-container': '#EC8701',
+        'dark-on-tertiary-container': '#3B1E00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F1419',
+        'dark-on-background': '#DEE3EA',
+        'dark-surface': '#0F1419',
+        'dark-surface-dim': '#0A0F14',
+        'dark-surface-bright': '#353A3F',
+        'dark-surface-container-lowest': '#0A0F14',
+        'dark-surface-container-low': '#171C21',
+        'dark-surface-container': '#1B2025',
+        'dark-surface-container-high': '#252A30',
+        'dark-surface-container-highest': '#30353B',
+        'dark-on-surface': '#DEE3EA',
+        'dark-surface-variant': '#3E4852',
+        'dark-on-surface-variant': '#BEC7D3',
+        'dark-outline': '#88929D',
+        'dark-outline-variant': '#3E4852',
+        'dark-inverse-surface': '#DEE3EA',
+        'dark-inverse-on-surface': '#171C21',
+        'dark-inverse-primary': '#006399',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Mulish:wght@600;700;800&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .reduce-motion *, .reduce-motion *::before, .reduce-motion *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary-container selection:text-dark-on-primary-container">
+  <div id="app-root" class="min-h-screen flex flex-col">
+
+    <!-- Sticky Glassmorphic Header -->
+    <header class="sticky top-0 z-40 bg-dark-surface/85 backdrop-blur-md border-b border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+        <!-- Brand Identity: Y5'S Emblem + TECHX TRAVELS -->
+        <a href="#hero" class="flex items-center gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded">
+          <div class="w-16 h-12 rounded-md bg-dark-surface-container-high border border-dark-outline-variant flex items-center justify-center shrink-0">
+            <svg width="52" height="34" viewBox="0 0 68 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M4 8L15 21V32M26 8L15 21" stroke="#00A8FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M45 8H32V19H40.5C44.5 19 46.5 21.5 46.5 25.5C46.5 29.5 44 32 40 32H31.5" stroke="#DEE3EA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M52 7V13M63 11.5C60.5 9 55 9.5 54 13C53 16.5 57 17.5 60 19C63 20.5 64 23.5 62.5 26.5C61 29.5 55.5 30 53 27.5" stroke="#95CCFF" stroke-width="3" stroke-linecap="round"></path>
+            </svg>
+          </div>
+          <div class="flex flex-col min-w-0">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="font-headline text-title-md sm:text-headline-md text-dark-on-surface tracking-tight">TECHX TRAVELS</span>
+              <span class="hidden sm:inline px-gutter-sm py-0.5 rounded bg-dark-secondary-container text-dark-on-secondary-container font-mono text-title-md">Y5&#39;S</span>
+            </div>
+            <span class="hidden sm:inline font-body text-label-sm text-dark-on-surface-variant">Your Journey. Our Responsibility.</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#hero" class="font-label text-label-lg text-dark-primary transition-colors duration-state-change">Home</a>
+          <a href="#why-us" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">About Us</a>
+          <a href="#cars-fleet" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">Cars</a>
+          <a href="#buses-fleet" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">Buses</a>
+          <a href="#fare-calculator" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">Packages</a>
+          <a href="#contact" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">Contact</a>
+          <a href="#auth-panel" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">Login</a>
+        </nav>
+
+        <!-- Primary Header CTA + Reduced Motion Toggle -->
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <button id="motion-toggle" type="button" aria-pressed="false" title="Toggle reduced motion" class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-sm py-2 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">motion_photos_paused</span>
+            <span>Motion</span>
+          </button>
+          <a href="#booking-engine" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md md:px-gutter-lg py-2 md:py-2.5 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:bg-dark-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            <span data-design-text-token="label-lg">Book Your Journey</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Top Entry Choice: For Trip Order vs For Rent -->
+      <section aria-label="Choose Service Mode" class="bg-dark-surface-container-lowest border-b border-dark-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-md grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <a href="#booking-engine" class="rounded-md bg-dark-surface-container border border-electric-blue p-gutter-md flex items-center justify-between gap-gutter-md hover:bg-dark-surface-container-high transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-11 h-11 rounded bg-dark-primary-container text-dark-on-primary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">luggage</span>
+              </div>
+              <div>
+                <span class="font-headline text-title-lg text-dark-on-surface block">For Trip Order</span>
+                <span class="font-body text-body-md text-dark-on-surface-variant">Book a car or luxury bus with live route &amp; fare</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-dark-primary text-title-lg shrink-0" aria-hidden="true">arrow_forward</span>
+          </a>
+
+          <a href="../owner-portal/CarOwnerPortal.html" class="rounded-md bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary p-gutter-md flex items-center justify-between gap-gutter-md hover:bg-dark-surface-container-high transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-11 h-11 rounded bg-dark-secondary-container text-dark-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">directions_car</span>
+              </div>
+              <div>
+                <span class="font-headline text-title-lg text-dark-on-surface block">For Rent (Car Owners)</span>
+                <span class="font-body text-body-md text-dark-on-surface-variant">Keep your car in TECHX TRAVELS, switch ON/OFF &amp; grab trips</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-dark-on-surface-variant text-title-lg shrink-0" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <!-- Simple 3-Step Flow Strip -->
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pb-gutter-md grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <div class="rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2 flex flex-wrap items-center justify-between gap-gutter-xs">
+            <span class="font-label text-label-sm text-dark-primary">Book in 3 Steps:</span>
+            <span class="font-body text-label-sm text-dark-on-surface-variant">1. Pick Route &amp; Car → 2. Verify OTP → 3. Instant Confirmation</span>
+          </div>
+          <div class="rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2 flex flex-wrap items-center justify-between gap-gutter-xs">
+            <span class="font-label text-label-sm text-dark-primary">Get Trips in 3 Steps:</span>
+            <span class="font-body text-label-sm text-dark-on-surface-variant">1. Upload RC &amp; Car Pic → 2. Flip Top Switch ON → 3. Tap Grab Trip</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cinematic Hero + Glassmorphic Booking Search Dock -->
+      <section id="hero" class="relative overflow-hidden border-b border-dark-outline-variant">
+        <div class="absolute inset-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCZq09VjjcXxxguOkjXqpb5BY75NPjIIW3PXx1bWvq1do-n68wBM38OkewRvl-SLqvPpMv6U8VSGvDB9NrNMsRon5jCLVs031CIa-Kk8KR-RxfswMDL5yiNYPNZ3H_MAUQGuvj-eTqMVrQJ91qaV6_6V4SG2ixAOCm8zwZB0dM5yE-JYLFyX93wpvrm_UXU-BZztBgp1zCbnjXPFznLkS2lMb4kINUTZcGaeaoUcVQyzTHeejRZQQi07HkyIw" alt="Luxury SUV travelling along an illuminated expressway at dusk" class="w-full h-full object-cover opacity-55" data-stitch-original-src="b0f297941f270fb4===../../images/hero_highway_luxury.jpg">
+          <div class="absolute inset-0 bg-gradient-to-r from-dark-surface via-dark-surface/85 to-dark-surface/45"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-surface via-transparent to-dark-surface/60"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-gutter-md md:px-page-margin py-16 md:py-24 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <!-- Hero Copy -->
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="inline-flex items-center gap-gutter-sm self-start px-gutter-md py-1.5 rounded-full bg-dark-surface-container-high/90 border border-dark-outline-variant">
+              <span class="material-symbols-outlined text-electric-blue text-title-md" aria-hidden="true">verified_user</span>
+              <span class="font-label text-label-sm uppercase tracking-wider text-dark-on-surface">Y5&#39;S Certified Intercity Fleet</span>
+            </div>
+
+            <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance">
+              Precision Intercity Travel, Built Around Your Route.
+            </h1>
+
+            <p class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">
+              Book chauffeur-driven SUVs, sedans, and 32-to-42 seater luxury coaches with real-time Google Maps road distance, transparent per-kilometre pricing, and verified dispatch.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <a href="#booking-engine" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:bg-dark-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">route</span>
+                <span>Book Your Journey</span>
+              </a>
+              <a href="#cars-fleet" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface font-label text-label-lg hover:border-dark-primary hover:text-dark-primary transition-colors duration-state-change">
+                <span>Explore 14 Vehicles</span>
+              </a>
+            </div>
+
+            <!-- Key Telemetry Strip -->
+            <div class="grid grid-cols-3 gap-gutter-md pt-gutter-md border-t border-dark-outline-variant">
+              <div>
+                <p class="font-mono text-headline-md text-dark-primary tabular-nums">11</p>
+                <p class="font-body text-label-sm text-dark-on-surface-variant">Car Models (Petrol/CNG/Diesel)</p>
+              </div>
+              <div>
+                <p class="font-mono text-headline-md text-dark-primary tabular-nums">3</p>
+                <p class="font-body text-label-sm text-dark-on-surface-variant">AC Coach Buses (32–42 Seats)</p>
+              </div>
+              <div>
+                <p class="font-mono text-headline-md text-dark-primary tabular-nums">24/7</p>
+                <p class="font-body text-label-sm text-dark-on-surface-variant">Live Route &amp; OTP Dispatch</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Glassmorphic Live Booking Search Panel -->
+          <div id="booking-engine" class="lg:col-span-6">
+            <div class="rounded-lg bg-dark-surface-container/90 backdrop-blur-md border border-dark-outline-variant p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm border-b border-dark-outline-variant pb-gutter-md">
+                <div>
+                  <h2 class="font-headline text-headline-md text-dark-on-surface">Route &amp; Fare Estimator</h2>
+                  <p class="font-body text-body-md text-dark-on-surface-variant">Actual road distance · Dynamic estimate</p>
+                </div>
+                <!-- Journey Type Toggle -->
+                <div role="group" aria-label="Journey Type" class="inline-flex rounded-full bg-dark-surface-container-lowest p-1 border border-dark-outline-variant">
+                  <button type="button" data-trip-type="oneway" class="trip-type-btn px-gutter-md py-1.5 rounded-full font-label text-label-sm bg-dark-primary-container text-dark-on-primary-container transition-colors duration-state-change">One Way Trip</button>
+                  <button type="button" data-trip-type="roundtrip" class="trip-type-btn px-gutter-md py-1.5 rounded-full font-label text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">Round Trip</button>
+                </div>
+              </div>
+
+              <!-- Pickup & Drop -->
+              <div class="grid grid-cols-1 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-dark-on-surface">Pickup location</span>
+                  <div class="relative flex items-center">
+                    <span class="material-symbols-outlined absolute left-3 text-electric-blue text-title-lg pointer-events-none" aria-hidden="true">trip_origin</span>
+                    <input id="pickup-input" type="text" list="location-suggestions" value="Mumbai Chhatrapati Shivaji International Airport" placeholder="Enter pickup address or select on map" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant pl-10 pr-gutter-md py-2.5 font-body text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+                  </div>
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-dark-on-surface">Drop location</span>
+                  <div class="relative flex items-center">
+                    <span class="material-symbols-outlined absolute left-3 text-dark-primary text-title-lg pointer-events-none" aria-hidden="true">location_on</span>
+                    <input id="drop-input" type="text" list="location-suggestions" value="Pune Koregaon Park, Maharashtra" placeholder="Enter destination address" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant pl-10 pr-gutter-md py-2.5 font-body text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+                  </div>
+                </label>
+
+                <datalist id="location-suggestions">
+                  <option value="Mumbai Chhatrapati Shivaji International Airport"></option>
+                  <option value="Pune Koregaon Park, Maharashtra"></option>
+                  <option value="Lonavala Expressway Plaza, Maharashtra"></option>
+                  <option value="Nashik Panchavati, Maharashtra"></option>
+                  <option value="Shirdi Sai Baba Temple Gate, Maharashtra"></option>
+                  <option value="Goa Panaji Bus Terminal"></option>
+                </datalist>
+              </div>
+
+              <!-- Dates & Vehicle Category -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-dark-on-surface">Journey date</span>
+                  <input id="start-date" type="date" min="2026-12-14" value="2026-12-18" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2.5 font-mono text-mono-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-dark-on-surface">Return / Service end date</span>
+                  <input id="end-date" type="date" min="2026-12-14" value="2026-12-19" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2.5 font-mono text-mono-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+                </label>
+              </div>
+
+              <div id="date-error" class="hidden rounded bg-dark-error-container text-dark-on-error-container px-gutter-md py-2 font-body text-body-md" role="alert">
+                Return date cannot be earlier than the journey start date.
+              </div>
+
+              <!-- Vehicle Category Switch + Calculate CTA -->
+              <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-gutter-md pt-gutter-xs">
+                <div role="group" aria-label="Vehicle Category" class="inline-flex rounded bg-dark-surface-container-lowest p-1 border border-dark-outline-variant">
+                  <button type="button" data-category="cars" class="cat-btn px-gutter-md py-2 rounded font-label text-label-lg bg-dark-secondary-container text-dark-on-secondary-container">Cars (11)</button>
+                  <button type="button" data-category="buses" class="cat-btn px-gutter-md py-2 rounded font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface">Buses (3)</button>
+                </div>
+
+                <button id="calculate-route-btn" type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:bg-dark-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">alt_route</span>
+                  <span data-design-text-token="label-lg">Calculate Route &amp; Fare</span>
+                </button>
+              </div>
+
+              <!-- Interactive Google Routes Telemetry Bar -->
+              <div class="rounded bg-dark-surface-container-lowest border border-dark-outline-variant p-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-electric-blue text-title-lg" aria-hidden="true">map</span>
+                  <div>
+                    <p class="font-label text-label-sm text-dark-on-surface-variant">Selected Highway Route</p>
+                    <p id="route-summary-text" class="font-body text-body-md text-dark-on-surface">Mumbai → Pune via Yashwantrao Chavan Expressway</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-gutter-lg">
+                  <div>
+                    <span class="font-label text-label-sm text-dark-on-surface-variant block">Road Distance</span>
+                    <span id="route-distance-display" class="font-mono text-title-md text-dark-primary tabular-nums">148 km</span>
+                  </div>
+                  <div>
+                    <span class="font-label text-label-sm text-dark-on-surface-variant block">Est. Duration</span>
+                    <span id="route-duration-display" class="font-mono text-title-md text-dark-on-surface tabular-nums">2h 45m</span>
+                  </div>
+                  <button id="alt-route-btn" type="button" class="px-gutter-sm py-1.5 rounded bg-dark-surface-container-high border border-dark-outline-variant font-label text-label-sm text-dark-primary hover:border-dark-primary">
+                    Alt Route (+18 km)
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Car Booking Section (11 Verified Models + Genuine Fuel Configurations) -->
+      <section id="cars-fleet" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface">Executive &amp; Family Cars</h2>
+            <p class="font-body text-body-lg text-dark-on-surface-variant mt-gutter-xs max-w-prose">
+              Select your preferred model and genuine fuel variant. Estimates update live from your selected road distance.
+            </p>
+          </div>
+          <div class="flex items-center gap-gutter-sm px-gutter-md py-2 rounded bg-dark-surface-container border border-dark-outline-variant">
+            <span class="material-symbols-outlined text-dark-primary text-title-md" aria-hidden="true">info</span>
+            <span class="font-body text-body-md text-dark-on-surface-variant">Kia Sonet verified in place of &#34;Kia Sonata&#34;</span>
+          </div>
+        </div>
+
+        <div id="cars-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Populated dynamically from verified vehicle catalog -->
+        </div>
+      </section>
+
+      <!-- Bus Booking Section (Separate Pricing & Coach Categories) -->
+      <section id="buses-fleet" class="bg-dark-surface-container-low border-y border-dark-outline-variant py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+            <div>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface">Luxury AC Touring Coaches</h2>
+              <p class="font-body text-body-lg text-dark-on-surface-variant mt-gutter-xs max-w-prose">
+                Dedicated coach pricing with minimum daily kilometre rules, push-back seating, and undercarriage luggage bays.
+              </p>
+            </div>
+            <span class="font-mono text-mono-md text-dark-primary bg-dark-surface-container-high px-gutter-md py-2 rounded border border-dark-outline-variant">
+              Min. 250 km/day coach policy
+            </span>
+          </div>
+
+          <div id="buses-grid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Populated dynamically from coach catalog -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Dynamic Price Calculator & Vehicle Comparison Table -->
+      <section id="fare-calculator" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section">
+        <div class="mb-gutter-xl">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface">Dynamic Fare Breakdown &amp; Comparison</h2>
+          <p class="font-body text-body-lg text-dark-on-surface-variant mt-gutter-xs">
+            All figures are transparent <strong class="text-dark-on-surface">Estimated Fares</strong> until confirmed by TECHX dispatch.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <!-- Selected Vehicle Fare Breakdown -->
+          <div class="lg:col-span-5 rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-md">
+              <div>
+                <span class="font-label text-label-sm uppercase tracking-wider text-dark-primary">Selected Vehicle</span>
+                <h3 id="calc-vehicle-name" class="font-headline text-headline-md text-dark-on-surface">Toyota Innova Crysta (Diesel)</h3>
+              </div>
+              <span id="calc-trip-badge" class="px-gutter-sm py-1 rounded-full bg-dark-secondary-container text-dark-on-secondary-container font-label text-label-sm">One Way</span>
+            </div>
+
+            <dl class="flex flex-col gap-gutter-sm font-body text-body-md">
+              <div class="flex justify-between">
+                <dt class="text-dark-on-surface-variant">Road Distance (<span id="calc-days-label">2 days</span>)</dt>
+                <dd id="calc-distance" class="font-mono text-dark-on-surface tabular-nums">148 km</dd>
+              </div>
+              <div class="flex justify-between">
+                <dt class="text-dark-on-surface-variant">Base Vehicle Fare (<span id="calc-rate">₹20/km</span>)</dt>
+                <dd id="calc-base-fare" class="font-mono text-dark-on-surface tabular-nums">₹2,960</dd>
+              </div>
+              <div class="flex justify-between">
+                <dt class="text-dark-on-surface-variant">Driver Allowance</dt>
+                <dd id="calc-driver" class="font-mono text-dark-on-surface tabular-nums">₹800</dd>
+              </div>
+              <div class="flex justify-between">
+                <dt class="text-dark-on-surface-variant">Estimated Highway Tolls</dt>
+                <dd id="calc-tolls" class="font-mono text-dark-on-surface tabular-nums">₹420</dd>
+              </div>
+              <div class="flex justify-between">
+                <dt class="text-dark-on-surface-variant">Airport / City Parking</dt>
+                <dd id="calc-parking" class="font-mono text-dark-on-surface tabular-nums">₹150</dd>
+              </div>
+              <div class="flex justify-between">
+                <dt class="text-dark-on-surface-variant">Applicable GST (5%)</dt>
+                <dd id="calc-tax" class="font-mono text-dark-on-surface tabular-nums">₹217</dd>
+              </div>
+            </dl>
+
+            <div class="pt-gutter-md border-t border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <div>
+                <span class="font-label text-label-lg text-dark-on-surface block">Estimated Total Amount</span>
+                <span class="font-body text-label-sm text-dark-on-surface-variant">Final invoice confirmed on dispatch</span>
+              </div>
+              <span id="calc-total" class="font-mono text-headline-lg text-dark-primary tabular-nums">₹4,547</span>
+            </div>
+
+            <a href="../auth/CustomerAuthOTP.html" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:bg-dark-primary transition-colors duration-state-change">
+              <span>Verify Account &amp; Confirm Booking</span>
+            </a>
+          </div>
+
+          <!-- Comparison Table -->
+          <div class="lg:col-span-7 overflow-x-auto">
+            <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-dark-surface-container-high border-b border-dark-outline-variant">
+                  <tr>
+                    <th scope="col" class="px-gutter-md py-3 font-label text-label-sm uppercase tracking-wider text-dark-on-surface-variant">Vehicle</th>
+                    <th scope="col" class="px-gutter-md py-3 font-label text-label-sm uppercase tracking-wider text-dark-on-surface-variant">Rate Per KM</th>
+                    <th scope="col" class="px-gutter-md py-3 font-label text-label-sm uppercase tracking-wider text-dark-on-surface-variant text-right">Estimated Fare</th>
+                  </tr>
+                </thead>
+                <tbody id="comparison-tbody" class="divide-y divide-dark-outline-variant">
+                  <!-- Populated dynamically -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Choose TECHX TRAVELS & Testimonials -->
+      <section id="why-us" class="bg-dark-surface-container-low border-y border-dark-outline-variant py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface">Why Choose TECHX TRAVELS</h2>
+            <p class="font-body text-body-lg text-dark-on-surface-variant max-w-prose">
+              Built for corporate charters, family road trips, and airport transfers that demand punctual vehicles and zero hidden surcharges.
+            </p>
+            <div class="flex flex-col gap-gutter-md pt-gutter-sm">
+              <div class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-electric-blue text-headline-md" aria-hidden="true">speed</span>
+                <div>
+                  <h3 class="font-headline text-title-md text-dark-on-surface">Real Highway Telemetry</h3>
+                  <p class="font-body text-body-md text-dark-on-surface-variant">Google Routes road-distance calculation prevents inflated flat-rate quotes.</p>
+                </div>
+              </div>
+              <div class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-electric-blue text-headline-md" aria-hidden="true">lock</span>
+                <div>
+                  <h3 class="font-headline text-title-md text-dark-on-surface">Verified Gmail &amp; Mobile OTP</h3>
+                  <p class="font-body text-body-md text-dark-on-surface-variant">Every booking is locked to a verified traveler with instant SMS &amp; email invoices.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg items-stretch">
+            <article class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <p class="font-body text-body-lg text-dark-on-surface">
+                &#34;Booked an Innova Crysta from Mumbai Airport to Pune. The route distance and toll estimate matched our final invoice to the rupee.&#34;
+              </p>
+              <div class="pt-gutter-sm border-t border-dark-outline-variant">
+                <p class="font-headline text-title-md text-dark-on-surface">Rohan Kulkarni</p>
+                <p class="font-body text-label-sm text-dark-on-surface-variant">Operations Lead · Pune</p>
+              </div>
+            </article>
+            <article class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <p class="font-body text-body-lg text-dark-on-surface">
+                &#34;Our 40-seater Y5&#39;S coach for a 3-day corporate offsite arrived 20 minutes early, spotless, and handled the ghat climb effortlessly.&#34;
+              </p>
+              <div class="pt-gutter-sm border-t border-dark-outline-variant">
+                <p class="font-headline text-title-md text-dark-on-surface">Ananya Deshmukh</p>
+                <p class="font-body text-label-sm text-dark-on-surface-variant">People Operations · Mumbai</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quick Customer Verification & Contact Anchor -->
+      <section id="auth-panel" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section">
+        <div class="rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg md:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm uppercase tracking-wider text-dark-primary">Secure Booking Gate</span>
+            <h2 class="font-headline text-headline-md text-dark-on-surface">Verify Your Gmail &amp; Mobile Number to Lock Your Vehicle</h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant max-w-prose">
+              TECHX TRAVELS checks real-time vehicle availability and prevents double bookings before issuing your unique <span class="font-mono text-dark-on-surface">TX-2026</span> booking ID.
+            </p>
+          </div>
+          <div class="lg:col-span-5 flex flex-wrap gap-gutter-md lg:justify-end">
+            <a href="../auth/CustomerAuthOTP.html" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:bg-dark-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">mark_email_read</span>
+              <span>Sign In / Verify OTP</span>
+            </a>
+            <a href="#contact" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface font-label text-label-lg hover:border-dark-primary">
+              <span>Contact Dispatch</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer & Configurable Contact Info -->
+    <footer id="contact" class="bg-dark-surface-container-lowest border-t border-dark-outline-variant py-12">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 md:grid-cols-4 gap-gutter-xl">
+        <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-xs">
+            <span class="font-headline text-title-lg text-dark-on-surface">TECHX TRAVELS</span>
+            <span class="px-gutter-xs py-0.5 rounded-sm bg-dark-secondary-container text-dark-on-secondary-container font-mono text-mono-sm">Y5&#39;S</span>
+          </div>
+          <p class="font-body text-body-md text-dark-on-surface-variant max-w-prose">
+            Your Journey. Our Responsibility. Intercity SUVs, sedans, and luxury AC coaches with transparent road-distance pricing.
+          </p>
+        </div>
+        <div>
+          <h3 class="font-headline text-title-md text-dark-on-surface mb-gutter-sm">Dispatch &amp; Support</h3>
+          <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-dark-on-surface-variant">
+            <li>Phone: Configured Company Hotline</li>
+            <li>Email: Configured Support Email</li>
+            <li>WhatsApp: 24/7 Enquiry Desk</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-headline text-title-md text-dark-on-surface mb-gutter-sm">Portals</h3>
+          <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-dark-on-surface-variant">
+            <li><a href="#booking-engine" class="hover:text-dark-primary">Book a Journey</a></li>
+            <li><a href="#auth-panel" class="hover:text-dark-primary">Customer Dashboard</a></li>
+            <li><a href="#auth-panel" class="hover:text-dark-primary">Admin Console</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script data-stitch-original-script="43305ff176e02344===../../images/car_sedan_fleet.jpg|||43305ff176e02344===../../images/car_sedan_fleet.jpg|||43305ff176e02344===../../images/car_sedan_fleet.jpg|||43305ff176e02344===../../images/car_sedan_fleet.jpg|||f024a3ea941d650c===../../images/car_suv_fleet.jpg|||f024a3ea941d650c===../../images/car_suv_fleet.jpg|||f024a3ea941d650c===../../images/car_suv_fleet.jpg|||f024a3ea941d650c===../../images/car_suv_fleet.jpg|||f024a3ea941d650c===../../images/car_suv_fleet.jpg|||f024a3ea941d650c===../../images/car_suv_fleet.jpg|||f024a3ea941d650c===../../images/car_suv_fleet.jpg|||37adce45049a3c9a===../../images/bus_luxury_coach.jpg|||37adce45049a3c9a===../../images/bus_luxury_coach.jpg|||37adce45049a3c9a===../../images/bus_luxury_coach.jpg">
+    (function () {
+      const VEHICLES = [
+        { id: 'swift', name: 'Swift', category: 'car', typeLabel: '5-Seater Hatchback', seats: 4, bags: 2, ac: 'AC', fuels: ['Petrol', 'CNG'], rate: 12, minKm: 100, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCdm_OTY9ADxK4wHU3Ac_N_pERHUtVIyiKWOjkbBvkZIj9PZZFnDhHQI-_0yG_6nmMeODkFhbfqkLgbZWPdT8w8ZPHuk9sOgLTLisSr_eEzIgq6Y7azdxvIWeoKYBNqfavJmpsxoDZfWuREyEI7trLMOQCrKzKkjKRrkbEIrbXLmHCkgZELV0E50jomcYSSWXcaPbaZOtXs3zrTvxWErNGE946_XD7jjIYTPVIngFXsUX9Bm0PE7P0T' },
+        { id: 'aura', name: 'Aura', category: 'car', typeLabel: '5-Seater Compact Sedan', seats: 4, bags: 3, ac: 'AC', fuels: ['Petrol', 'CNG'], rate: 13, minKm: 100, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCdm_OTY9ADxK4wHU3Ac_N_pERHUtVIyiKWOjkbBvkZIj9PZZFnDhHQI-_0yG_6nmMeODkFhbfqkLgbZWPdT8w8ZPHuk9sOgLTLisSr_eEzIgq6Y7azdxvIWeoKYBNqfavJmpsxoDZfWuREyEI7trLMOQCrKzKkjKRrkbEIrbXLmHCkgZELV0E50jomcYSSWXcaPbaZOtXs3zrTvxWErNGE946_XD7jjIYTPVIngFXsUX9Bm0PE7P0T' },
+        { id: 'punch', name: 'Punch', category: 'car', typeLabel: '5-Seater Micro-SUV', seats: 5, bags: 2, ac: 'AC', fuels: ['Petrol', 'CNG'], rate: 13, minKm: 100, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCdm_OTY9ADxK4wHU3Ac_N_pERHUtVIyiKWOjkbBvkZIj9PZZFnDhHQI-_0yG_6nmMeODkFhbfqkLgbZWPdT8w8ZPHuk9sOgLTLisSr_eEzIgq6Y7azdxvIWeoKYBNqfavJmpsxoDZfWuREyEI7trLMOQCrKzKkjKRrkbEIrbXLmHCkgZELV0E50jomcYSSWXcaPbaZOtXs3zrTvxWErNGE946_XD7jjIYTPVIngFXsUX9Bm0PE7P0T' },
+        { id: 'sonet', name: 'Kia Sonet', category: 'car', typeLabel: '5-Seater Compact SUV', seats: 5, bags: 3, ac: 'Auto AC', fuels: ['Petrol', 'Diesel'], rate: 15, minKm: 120, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCdm_OTY9ADxK4wHU3Ac_N_pERHUtVIyiKWOjkbBvkZIj9PZZFnDhHQI-_0yG_6nmMeODkFhbfqkLgbZWPdT8w8ZPHuk9sOgLTLisSr_eEzIgq6Y7azdxvIWeoKYBNqfavJmpsxoDZfWuREyEI7trLMOQCrKzKkjKRrkbEIrbXLmHCkgZELV0E50jomcYSSWXcaPbaZOtXs3zrTvxWErNGE946_XD7jjIYTPVIngFXsUX9Bm0PE7P0T' },
+        { id: 'creta', name: 'Creta', category: 'car', typeLabel: '5-Seater SUV', seats: 5, bags: 4, ac: 'Dual-Zone AC', fuels: ['Petrol', 'Diesel'], rate: 16, minKm: 120, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCu_ejbZUTHxhA_GQ0OLoYaDEQoSp-7Bzlr2UFtxuSa9PwPa5tLBZhKLTWyreuPP_HNC6RHZr8-lR3kYZZrlgegIEzLvCxfJp1r0Rg7kahRfP7xiPGwcQuf7ISE6BHOBalcVS3btFCNNBDYGPbFewtORe19Rr_5eGnMIvdOgXTL7VRR0vmlEG1U5XQtU_E-6oTqA75sp_r3YqA-TK6CnLj80-AzfmKY62BCzOtKAylbRgYpq3WyKQ' },
+        { id: 'ertiga', name: 'Ertiga', category: 'car', typeLabel: '7-Seater MPV', seats: 7, bags: 3, ac: 'Rear AC', fuels: ['Petrol', 'CNG'], rate: 15, minKm: 150, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCu_ejbZUTHxhA_GQ0OLoYaDEQoSp-7Bzlr2UFtxuSa9PwPa5tLBZhKLTWyreuPP_HNC6RHZr8-lR3kYZZrlgegIEzLvCxfJp1r0Rg7kahRfP7xiPGwcQuf7ISE6BHOBalcVS3btFCNNBDYGPbFewtORe19Rr_5eGnMIvdOgXTL7VRR0vmlEG1U5XQtU_E-6oTqA75sp_r3YqA-TK6CnLj80-AzfmKY62BCzOtKAylbRgYpq3WyKQ' },
+        { id: 'xl6', name: 'XL6', category: 'car', typeLabel: '6-Seater Captain MPV', seats: 6, bags: 3, ac: 'Auto AC', fuels: ['Petrol', 'CNG'], rate: 17, minKm: 150, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCu_ejbZUTHxhA_GQ0OLoYaDEQoSp-7Bzlr2UFtxuSa9PwPa5tLBZhKLTWyreuPP_HNC6RHZr8-lR3kYZZrlgegIEzLvCxfJp1r0Rg7kahRfP7xiPGwcQuf7ISE6BHOBalcVS3btFCNNBDYGPbFewtORe19Rr_5eGnMIvdOgXTL7VRR0vmlEG1U5XQtU_E-6oTqA75sp_r3YqA-TK6CnLj80-AzfmKY62BCzOtKAylbRgYpq3WyKQ' },
+        { id: 'innova', name: 'Innova Crysta', category: 'car', typeLabel: '7-Seater Executive MPV', seats: 7, bags: 4, ac: 'Dual AC', fuels: ['Diesel'], rate: 20, minKm: 200, bookedUntil: '19 Dec', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCu_ejbZUTHxhA_GQ0OLoYaDEQoSp-7Bzlr2UFtxuSa9PwPa5tLBZhKLTWyreuPP_HNC6RHZr8-lR3kYZZrlgegIEzLvCxfJp1r0Rg7kahRfP7xiPGwcQuf7ISE6BHOBalcVS3btFCNNBDYGPbFewtORe19Rr_5eGnMIvdOgXTL7VRR0vmlEG1U5XQtU_E-6oTqA75sp_r3YqA-TK6CnLj80-AzfmKY62BCzOtKAylbRgYpq3WyKQ' },
+        { id: 'xuv500', name: 'XUV500', category: 'car', typeLabel: '7-Seater SUV', seats: 7, bags: 4, ac: 'Dual AC', fuels: ['Diesel'], rate: 19, minKm: 180, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCu_ejbZUTHxhA_GQ0OLoYaDEQoSp-7Bzlr2UFtxuSa9PwPa5tLBZhKLTWyreuPP_HNC6RHZr8-lR3kYZZrlgegIEzLvCxfJp1r0Rg7kahRfP7xiPGwcQuf7ISE6BHOBalcVS3btFCNNBDYGPbFewtORe19Rr_5eGnMIvdOgXTL7VRR0vmlEG1U5XQtU_E-6oTqA75sp_r3YqA-TK6CnLj80-AzfmKY62BCzOtKAylbRgYpq3WyKQ' },
+        { id: 'xuv700', name: 'XUV700', category: 'car', typeLabel: '7-Seater Luxury SUV', seats: 7, bags: 4, ac: 'Dual-Zone AC', fuels: ['Petrol', 'Diesel'], rate: 23, minKm: 200, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCu_ejbZUTHxhA_GQ0OLoYaDEQoSp-7Bzlr2UFtxuSa9PwPa5tLBZhKLTWyreuPP_HNC6RHZr8-lR3kYZZrlgegIEzLvCxfJp1r0Rg7kahRfP7xiPGwcQuf7ISE6BHOBalcVS3btFCNNBDYGPbFewtORe19Rr_5eGnMIvdOgXTL7VRR0vmlEG1U5XQtU_E-6oTqA75sp_r3YqA-TK6CnLj80-AzfmKY62BCzOtKAylbRgYpq3WyKQ' },
+        { id: 'scorpio', name: 'Scorpio', category: 'car', typeLabel: '7-Seater Highway SUV', seats: 7, bags: 4, ac: 'Rear AC', fuels: ['Diesel'], rate: 18, minKm: 180, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCu_ejbZUTHxhA_GQ0OLoYaDEQoSp-7Bzlr2UFtxuSa9PwPa5tLBZhKLTWyreuPP_HNC6RHZr8-lR3kYZZrlgegIEzLvCxfJp1r0Rg7kahRfP7xiPGwcQuf7ISE6BHOBalcVS3btFCNNBDYGPbFewtORe19Rr_5eGnMIvdOgXTL7VRR0vmlEG1U5XQtU_E-6oTqA75sp_r3YqA-TK6CnLj80-AzfmKY62BCzOtKAylbRgYpq3WyKQ' },
+        { id: 'bus32', name: '32 Seater Coach', category: 'bus', typeLabel: '32-Seater AC Bus', seats: 32, bags: 32, ac: 'Full Roof AC', fuels: ['Diesel'], rate: 38, minKm: 250, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCBivh00J-Qe6N-7HNfOCblm6NqCiFAskwmV1pHzWN9EKuXEVojyi7xE0PpEEP2ZmkOHhSiFRcBWRmHLph53PEvpvFwIP2kVeeRL_oBhZMgyF4KpJer-4DRZEwiHxO30IRwJy3-Cj7Vh2TvJk1C2avrxjVFbVFfaL5cmLIpVw-ekakLBarPTuGaJAPusC85BpZhAYCzPqsKjgJTwEQ8sp7NQznQgeD7bptaAY60LbU0daLIzv4LsAXkCw' },
+        { id: 'bus40', name: '40 Seater Coach', category: 'bus', typeLabel: '40-Seater Luxury Bus', seats: 40, bags: 40, ac: 'Full Roof AC', fuels: ['Diesel'], rate: 45, minKm: 250, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCBivh00J-Qe6N-7HNfOCblm6NqCiFAskwmV1pHzWN9EKuXEVojyi7xE0PpEEP2ZmkOHhSiFRcBWRmHLph53PEvpvFwIP2kVeeRL_oBhZMgyF4KpJer-4DRZEwiHxO30IRwJy3-Cj7Vh2TvJk1C2avrxjVFbVFfaL5cmLIpVw-ekakLBarPTuGaJAPusC85BpZhAYCzPqsKjgJTwEQ8sp7NQznQgeD7bptaAY60LbU0daLIzv4LsAXkCw' },
+        { id: 'bus42', name: '42 Seater Coach', category: 'bus', typeLabel: '42-Seater Executive Bus', seats: 42, bags: 42, ac: 'Full Roof AC', fuels: ['Diesel'], rate: 48, minKm: 250, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCBivh00J-Qe6N-7HNfOCblm6NqCiFAskwmV1pHzWN9EKuXEVojyi7xE0PpEEP2ZmkOHhSiFRcBWRmHLph53PEvpvFwIP2kVeeRL_oBhZMgyF4KpJer-4DRZEwiHxO30IRwJy3-Cj7Vh2TvJk1C2avrxjVFbVFfaL5cmLIpVw-ekakLBarPTuGaJAPusC85BpZhAYCzPqsKjgJTwEQ8sp7NQznQgeD7bptaAY60LbU0daLIzv4LsAXkCw' }
+      ];
+
+      let state = {
+        tripType: 'oneway',
+        distanceKm: 148,
+        days: 2,
+        selectedId: 'xuv700',
+        selectedFuel: { swift: 'Petrol', aura: 'Petrol', punch: 'Petrol', sonet: 'Petrol', creta: 'Petrol', ertiga: 'Petrol', xl6: 'Petrol', innova: 'Diesel', xuv500: 'Diesel', xuv700: 'Diesel', scorpio: 'Diesel', bus32: 'Diesel', bus40: 'Diesel', bus42: 'Diesel' }
+      };
+
+      const fmt = (n) => '₹' + Math.round(n).toLocaleString('en-IN');
+
+      function computeFare(v) {
+        const effectiveDistance = state.tripType === 'roundtrip' ? state.distanceKm * 2 : state.distanceKm;
+        const chargeableKm = Math.max(effectiveDistance, v.minKm);
+        const base = chargeableKm * v.rate;
+        const driver = (v.category === 'bus' ? 1000 : 400) * state.days;
+        const tolls = state.tripType === 'roundtrip' ? 840 : 420;
+        const parking = v.category === 'bus' ? 400 : 150;
+        const tax = (base + driver + tolls + parking) * 0.05;
+        return { chargeableKm, base, driver, tolls, parking, tax, total: base + driver + tolls + parking + tax };
+      }
+
+      function renderCards() {
+        const carsGrid = document.getElementById('cars-grid');
+        const busesGrid = document.getElementById('buses-grid');
+        carsGrid.innerHTML = '';
+        busesGrid.innerHTML = '';
+
+        VEHICLES.forEach((v) => {
+          const fare = computeFare(v);
+          const isBooked = Boolean(v.bookedUntil);
+          const isSelected = !isBooked && state.selectedId === v.id;
+          const activeFuel = state.selectedFuel[v.id] || v.fuels[0];
+          const card = document.createElement('article');
+          card.setAttribute('data-component-id', 'card-action');
+          card.setAttribute('data-component-type', 'card');
+          card.setAttribute('data-component-variant', 'action');
+          card.className = 'rounded-md bg-dark-surface-container border overflow-hidden flex flex-col justify-between transition-colors duration-state-change ' + (isSelected ? 'border-electric-blue ring-1 ring-electric-blue' : 'border-dark-outline-variant hover:border-dark-primary') + (isBooked ? ' opacity-75' : '');
+
+          const fuelButtons = v.fuels.map((f) => {
+            const active = f === activeFuel;
+            return `<button type="button" data-fuel-vehicle="${v.id}" data-fuel="${f}" ${isBooked ? 'disabled' : ''} class="px-gutter-sm py-1 rounded-full font-label text-label-sm transition-colors duration-state-change ${active ? 'bg-dark-secondary-container text-dark-on-secondary-container' : 'bg-dark-surface-container-high text-dark-on-surface-variant hover:text-dark-on-surface'}">${f}</button>`;
+          }).join('');
+
+          card.innerHTML = `
+            <div>
+              <div class="relative h-44 overflow-hidden bg-dark-surface-container-lowest">
+                <img src="${v.img}" alt="${v.name}" class="w-full h-full object-cover">
+                ${isBooked ? `<span class="absolute top-3 right-3 px-gutter-sm py-1 rounded-full bg-dark-error-container text-dark-on-error-container font-label text-label-sm">Not Available · Booked until ${v.bookedUntil}</span>` : ''}
+              </div>
+              <header class="p-gutter-lg pb-gutter-md flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <span class="font-label text-label-sm uppercase tracking-wider text-dark-primary" data-design-text-token="label-sm">${v.typeLabel}</span>
+                  <h3 class="font-headline text-title-lg text-dark-on-surface mt-gutter-xs" data-design-text-token="title-lg">${v.name}</h3>
+                  <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">${v.seats} Seats · ${v.bags} Bags · ${v.ac}</p>
+                </div>
+                <span class="font-mono text-mono-md text-dark-primary bg-dark-surface-container-high px-gutter-sm py-gutter-xs rounded tabular-nums" data-design-text-token="mono-md">₹${v.rate}/km</span>
+              </header>
+              <div class="px-gutter-lg pb-gutter-md flex flex-col gap-gutter-sm">
+                <div class="flex flex-wrap items-center gap-gutter-xs">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant mr-gutter-xs">Fuel:</span>
+                  ${fuelButtons}
+                </div>
+                <div class="flex items-baseline justify-between pt-gutter-sm border-t border-dark-outline-variant">
+                  <span class="font-body text-body-md text-dark-on-surface-variant">Est. Fare (min ${v.minKm} km)</span>
+                  <span class="font-mono text-title-lg text-dark-on-surface tabular-nums">${fmt(fare.total)}</span>
+                </div>
+              </div>
+            </div>
+            <footer class="p-gutter-lg pt-0">
+              <button type="button" ${isBooked ? 'disabled' : `data-select-vehicle="${v.id}"`} class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded font-label text-label-lg transition-colors duration-state-change ${isBooked ? 'bg-dark-surface-container-highest text-dark-outline cursor-not-allowed' : (isSelected ? 'bg-dark-primary text-dark-on-primary' : 'bg-dark-primary-container text-dark-on-primary-container hover:bg-dark-primary')}">
+                <span data-design-text-token="label-lg">${isBooked ? 'Not Available (Booked)' : (isSelected ? 'Selected · View Breakdown' : 'Select ' + v.name)}</span>
+              </button>
+            </footer>
+          `;
+
+          if (v.category === 'car') carsGrid.appendChild(card);
+          else busesGrid.appendChild(card);
+        });
+      }
+
+      function renderBreakdownAndTable() {
+        const v = VEHICLES.find((x) => x.id === state.selectedId) || VEHICLES[7];
+        const f = computeFare(v);
+        document.getElementById('calc-vehicle-name').textContent = `${v.name} (${state.selectedFuel[v.id]})`;
+        document.getElementById('calc-trip-badge').textContent = state.tripType === 'roundtrip' ? 'Round Trip' : 'One Way';
+        document.getElementById('calc-days-label').textContent = `${state.days} ${state.days === 1 ? 'day' : 'days'}`;
+        document.getElementById('calc-distance').textContent = `${f.chargeableKm} km`;
+        document.getElementById('calc-rate').textContent = `₹${v.rate}/km`;
+        document.getElementById('calc-base-fare').textContent = fmt(f.base);
+        document.getElementById('calc-driver').textContent = fmt(f.driver);
+        document.getElementById('calc-tolls').textContent = fmt(f.tolls);
+        document.getElementById('calc-parking').textContent = fmt(f.parking);
+        document.getElementById('calc-tax').textContent = fmt(f.tax);
+        document.getElementById('calc-total').textContent = fmt(f.total);
+
+        const tbody = document.getElementById('comparison-tbody');
+        tbody.innerHTML = VEHICLES.map((item) => {
+          const itemFare = computeFare(item);
+          const active = item.id === state.selectedId;
+          return `
+            <tr class="${active ? 'bg-dark-secondary-container/25' : 'hover:bg-dark-surface-container-high'} transition-colors duration-state-change">
+              <td class="px-gutter-md py-3 font-body text-body-md text-dark-on-surface">${item.name} <span class="text-dark-on-surface-variant">(${item.fuels.join(' / ')})</span></td>
+              <td class="px-gutter-md py-3 font-mono text-mono-md text-dark-on-surface-variant tabular-nums">₹${item.rate}/km</td>
+              <td class="px-gutter-md py-3 font-mono text-mono-md text-dark-primary tabular-nums text-right">${fmt(itemFare.total)}</td>
+            </tr>
+          `;
+        }).join('');
+      }
+
+      document.addEventListener('click', (e) => {
+        const fuelBtn = e.target.closest('[data-fuel-vehicle]');
+        if (fuelBtn) {
+          state.selectedFuel[fuelBtn.dataset.fuelVehicle] = fuelBtn.dataset.fuel;
+          renderCards();
+          renderBreakdownAndTable();
+          return;
+        }
+        const selectBtn = e.target.closest('[data-select-vehicle]');
+        if (selectBtn) {
+          state.selectedId = selectBtn.dataset.selectVehicle;
+          renderCards();
+          renderBreakdownAndTable();
+          document.getElementById('fare-calculator').scrollIntoView({ behavior: 'smooth' });
+          return;
+        }
+        const tripBtn = e.target.closest('.trip-type-btn');
+        if (tripBtn) {
+          state.tripType = tripBtn.dataset.tripType;
+          document.querySelectorAll('.trip-type-btn').forEach((b) => {
+            const active = b.dataset.tripType === state.tripType;
+            b.className = 'trip-type-btn px-gutter-md py-1.5 rounded-full font-label text-label-sm transition-colors duration-state-change ' + (active ? 'bg-dark-primary-container text-dark-on-primary-container' : 'text-dark-on-surface-variant hover:text-dark-on-surface');
+          });
+          renderCards();
+          renderBreakdownAndTable();
+          return;
+        }
+        const catBtn = e.target.closest('.cat-btn');
+        if (catBtn) {
+          const targetId = catBtn.dataset.category === 'buses' ? 'buses-fleet' : 'cars-fleet';
+          document.getElementById(targetId).scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+
+      document.getElementById('alt-route-btn').addEventListener('click', () => {
+        state.distanceKm = state.distanceKm === 148 ? 166 : 148;
+        document.getElementById('route-distance-display').textContent = `${state.distanceKm} km`;
+        document.getElementById('route-duration-display').textContent = state.distanceKm === 148 ? '2h 45m' : '3h 15m';
+        document.getElementById('route-summary-text').textContent = state.distanceKm === 148 ? 'Mumbai → Pune via Yashwantrao Chavan Expressway' : 'Mumbai → Pune via Old Mumbai-Pune Highway (NH48)';
+        renderCards();
+        renderBreakdownAndTable();
+      });
+
+      document.getElementById('calculate-route-btn').addEventListener('click', () => {
+        const s = document.getElementById('start-date').value;
+        const end = document.getElementById('end-date').value;
+        const err = document.getElementById('date-error');
+        if (s && end && end < s) {
+          err.classList.remove('hidden');
+          return;
+        }
+        err.classList.add('hidden');
+        if (s && end) {
+          const diff = Math.max(1, Math.round((new Date(end) - new Date(s)) / 86400000) + 1);
+          state.days = diff;
+        }
+        renderCards();
+        renderBreakdownAndTable();
+        document.getElementById('fare-calculator').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      document.getElementById('motion-toggle').addEventListener('click', (e) => {
+        const root = document.getElementById('app-root');
+        const reduced = root.classList.toggle('reduce-motion');
+        e.currentTarget.setAttribute('aria-pressed', String(reduced));
+      });
+
+      renderCards();
+      renderBreakdownAndTable();
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,523 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Authentication &amp; OTP Verification — TECHX TRAVELS (Y5&#39;S)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b872fbb91d329345===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'electric-blue': '#00A8FF',
+        'metallic-silver': '#C2C7CE',
+        'success': '#34D399',
+        'on-success': '#003824',
+        'warning': '#FBBF24',
+        'on-warning': '#3D2900',
+        'dark-primary': '#95CCFF',
+        'dark-on-primary': '#003352',
+        'dark-primary-container': '#00A8FF',
+        'dark-on-primary-container': '#002B45',
+        'dark-secondary': '#A4CAF0',
+        'dark-on-secondary': '#013352',
+        'dark-secondary-container': '#214A6A',
+        'dark-on-secondary-container': '#CFE6FF',
+        'dark-tertiary': '#FFB877',
+        'dark-on-tertiary': '#4B2700',
+        'dark-tertiary-container': '#EC8701',
+        'dark-on-tertiary-container': '#3B1E00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F1419',
+        'dark-on-background': '#DEE3EA',
+        'dark-surface': '#0F1419',
+        'dark-surface-dim': '#0A0F14',
+        'dark-surface-bright': '#353A3F',
+        'dark-surface-container-lowest': '#0A0F14',
+        'dark-surface-container-low': '#171C21',
+        'dark-surface-container': '#1B2025',
+        'dark-surface-container-high': '#252A30',
+        'dark-surface-container-highest': '#30353B',
+        'dark-on-surface': '#DEE3EA',
+        'dark-surface-variant': '#3E4852',
+        'dark-on-surface-variant': '#BEC7D3',
+        'dark-outline': '#88929D',
+        'dark-outline-variant': '#3E4852',
+        'dark-inverse-surface': '#DEE3EA',
+        'dark-inverse-on-surface': '#171C21',
+        'dark-inverse-primary': '#006399',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Mulish:wght@600;700;800&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary-container selection:text-dark-on-primary-container">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Focused Auth / Task-Flow Header -->
+    <header class="bg-dark-surface/90 backdrop-blur-md border-b border-dark-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+        <a href="../home/TechxTravelsHome.html" class="flex items-center gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded">
+          <div class="w-16 h-12 rounded-md bg-dark-surface-container-high border border-dark-outline-variant flex items-center justify-center shrink-0">
+            <svg width="52" height="34" viewBox="0 0 68 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M4 8L15 21V32M26 8L15 21" stroke="#00A8FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M45 8H32V19H40.5C44.5 19 46.5 21.5 46.5 25.5C46.5 29.5 44 32 40 32H31.5" stroke="#DEE3EA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M52 7V13M63 11.5C60.5 9 55 9.5 54 13C53 16.5 57 17.5 60 19C63 20.5 64 23.5 62.5 26.5C61 29.5 55.5 30 53 27.5" stroke="#95CCFF" stroke-width="3" stroke-linecap="round"></path>
+            </svg>
+          </div>
+          <div class="flex flex-col min-w-0">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="font-headline text-title-md sm:text-headline-md text-dark-on-surface tracking-tight">TECHX TRAVELS</span>
+              <span class="hidden sm:inline px-gutter-sm py-0.5 rounded bg-dark-secondary-container text-dark-on-secondary-container font-mono text-title-md">Y5&#39;S</span>
+            </div>
+            <span class="hidden sm:inline font-body text-label-sm text-dark-on-surface-variant">Your Journey. Our Responsibility.</span>
+          </div>
+        </a>
+
+        <a href="../route-selection/InteractiveRouteSelection.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface hover:border-dark-primary font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span>Back to Route</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-6xl w-full mx-auto px-gutter-md md:px-page-margin py-gutter-xl md:py-12 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+      <!-- Left: Auth & Dual Verification Workspace -->
+      <section class="lg:col-span-7 rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+        <!-- Auth Mode Tabs -->
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md border-b border-dark-outline-variant pb-gutter-md">
+          <div>
+            <span class="font-label text-label-sm uppercase tracking-wider text-dark-primary">Step 2 · Traveler Verification</span>
+            <h1 class="font-headline text-headline-md text-dark-on-surface mt-gutter-xs">Verify Account to Confirm Booking</h1>
+          </div>
+          <div role="tablist" aria-label="Authentication Mode" class="inline-flex rounded bg-dark-surface-container-lowest p-1 border border-dark-outline-variant">
+            <button type="button" role="tab" aria-selected="true" data-auth-tab="register" class="auth-tab-btn px-gutter-md py-1.5 rounded font-label text-label-sm bg-dark-primary-container text-dark-on-primary-container">Register &amp; Verify</button>
+            <button type="button" role="tab" aria-selected="false" data-auth-tab="signin" class="auth-tab-btn px-gutter-md py-1.5 rounded font-label text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface">Sign In</button>
+            <button type="button" role="tab" aria-selected="false" data-auth-tab="forgot" class="auth-tab-btn px-gutter-md py-1.5 rounded font-label text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface">Reset</button>
+          </div>
+        </div>
+
+        <!-- PANEL 1: Register & Dual Verification (Gmail + Mobile OTP) -->
+        <div id="panel-register" class="flex flex-col gap-gutter-lg">
+          <!-- Full Name & Password -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-dark-on-surface">Full name</span>
+              <input id="reg-name" type="text" value="Aarav Mehta" placeholder="Matches government ID" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2.5 font-body text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-dark-on-surface">Create password</span>
+              <div class="relative flex items-center">
+                <input id="reg-password" type="password" value="Techx@2026" placeholder="Min 8 chars, 1 symbol" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant pl-gutter-md pr-10 py-2.5 font-body text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+                <button type="button" id="toggle-reg-pw" aria-label="Toggle password visibility" class="absolute right-3 text-dark-on-surface-variant hover:text-dark-on-surface">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+                </button>
+              </div>
+            </label>
+          </div>
+
+          <!-- Block A: Gmail Inbox Ownership Verification -->
+          <div class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-electric-blue text-title-lg" aria-hidden="true">mail</span>
+                <div>
+                  <h2 class="font-headline text-title-md text-dark-on-surface">1. Gmail Ownership Verification</h2>
+                  <p class="font-body text-label-sm text-dark-on-surface-variant">Inbox access is verified via 6-digit code—format alone is never trusted.</p>
+                </div>
+              </div>
+              <span id="email-status-badge" class="px-gutter-sm py-1 rounded-full bg-dark-surface-container-high text-dark-on-surface-variant font-label text-label-sm">Unverified</span>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-gutter-sm items-stretch sm:items-center">
+              <input id="email-input" type="email" value="aarav.mehta@gmail.com" placeholder="yourname@gmail.com" class="flex-1 rounded bg-dark-surface-container border border-dark-outline-variant px-gutter-md py-2.5 font-body text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+              <button id="send-email-otp-btn" type="button" class="px-gutter-md py-2.5 rounded bg-dark-secondary-container text-dark-on-secondary-container font-label text-label-lg hover:bg-dark-primary hover:text-dark-on-primary transition-colors duration-state-change">
+                Send Email OTP
+              </button>
+            </div>
+
+            <div id="email-otp-row" class="hidden flex-col gap-gutter-sm pt-gutter-xs border-t border-dark-outline-variant">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <span class="font-body text-body-md text-dark-on-surface-variant">Enter 6-digit code sent to your Gmail inbox (demo: <span class="font-mono text-dark-primary">482910</span>)</span>
+              </div>
+              <div class="flex flex-col sm:flex-row gap-gutter-sm items-stretch sm:items-center">
+                <input id="email-otp-input" type="text" inputmode="numeric" maxlength="6" placeholder="6-digit email code" class="flex-1 rounded bg-dark-surface-container border border-dark-outline-variant px-gutter-md py-2 font-mono text-mono-md text-dark-on-surface tracking-widest focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+                <button id="verify-email-otp-btn" type="button" class="px-gutter-md py-2 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:bg-dark-primary">
+                  Verify Email
+                </button>
+              </div>
+            </div>
+            <p id="email-feedback" class="hidden font-body text-label-sm text-dark-error" role="alert"></p>
+          </div>
+
+          <!-- Block B: Mobile Number SMS OTP Verification -->
+          <div class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-electric-blue text-title-lg" aria-hidden="true">sms</span>
+                <div>
+                  <h2 class="font-headline text-title-md text-dark-on-surface">2. Mobile SMS OTP Verification</h2>
+                  <p class="font-body text-label-sm text-dark-on-surface-variant">Rate-limited 6-digit SMS code with 5-minute expiry &amp; attempt lock.</p>
+                </div>
+              </div>
+              <span id="phone-status-badge" class="px-gutter-sm py-1 rounded-full bg-dark-surface-container-high text-dark-on-surface-variant font-label text-label-sm">Unverified</span>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-gutter-sm items-stretch sm:items-center">
+              <select id="country-code" aria-label="Country code" class="rounded bg-dark-surface-container border border-dark-outline-variant px-gutter-sm py-2.5 font-mono text-mono-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+                <option value="+91">+91 (IN)</option>
+                <option value="+971">+971 (AE)</option>
+                <option value="+44">+44 (UK)</option>
+                <option value="+1">+1 (US)</option>
+              </select>
+              <input id="phone-input" type="tel" inputmode="numeric" value="9820451120" placeholder="10-digit mobile number" class="flex-1 rounded bg-dark-surface-container border border-dark-outline-variant px-gutter-md py-2.5 font-mono text-mono-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+              <button id="send-sms-otp-btn" type="button" class="px-gutter-md py-2.5 rounded bg-dark-secondary-container text-dark-on-secondary-container font-label text-label-lg hover:bg-dark-primary hover:text-dark-on-primary transition-colors duration-state-change">
+                Send SMS OTP
+              </button>
+            </div>
+
+            <!-- 6-Digit SMS OTP Entry -->
+            <div id="sms-otp-row" class="hidden flex-col gap-gutter-sm pt-gutter-xs border-t border-dark-outline-variant">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <span class="font-body text-body-md text-dark-on-surface-variant">Enter 6-digit SMS OTP (demo: <span class="font-mono text-dark-primary">739204</span>)</span>
+                <span class="font-mono text-mono-sm text-dark-primary tabular-nums">Expires in <span id="otp-expiry-timer">04:59</span></span>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <div class="flex items-center gap-gutter-xs" role="group" aria-label="6-digit SMS OTP">
+                  <input type="text" inputmode="numeric" maxlength="1" aria-label="OTP digit 1" class="otp-box w-10 h-11 text-center rounded bg-dark-surface-container border border-dark-outline-variant font-mono text-title-md text-dark-on-surface focus:border-electric-blue focus:ring-1 focus:ring-electric-blue focus:outline-none">
+                  <input type="text" inputmode="numeric" maxlength="1" aria-label="OTP digit 2" class="otp-box w-10 h-11 text-center rounded bg-dark-surface-container border border-dark-outline-variant font-mono text-title-md text-dark-on-surface focus:border-electric-blue focus:ring-1 focus:ring-electric-blue focus:outline-none">
+                  <input type="text" inputmode="numeric" maxlength="1" aria-label="OTP digit 3" class="otp-box w-10 h-11 text-center rounded bg-dark-surface-container border border-dark-outline-variant font-mono text-title-md text-dark-on-surface focus:border-electric-blue focus:ring-1 focus:ring-electric-blue focus:outline-none">
+                  <input type="text" inputmode="numeric" maxlength="1" aria-label="OTP digit 4" class="otp-box w-10 h-11 text-center rounded bg-dark-surface-container border border-dark-outline-variant font-mono text-title-md text-dark-on-surface focus:border-electric-blue focus:ring-1 focus:ring-electric-blue focus:outline-none">
+                  <input type="text" inputmode="numeric" maxlength="1" aria-label="OTP digit 5" class="otp-box w-10 h-11 text-center rounded bg-dark-surface-container border border-dark-outline-variant font-mono text-title-md text-dark-on-surface focus:border-electric-blue focus:ring-1 focus:ring-electric-blue focus:outline-none">
+                  <input type="text" inputmode="numeric" maxlength="1" aria-label="OTP digit 6" class="otp-box w-10 h-11 text-center rounded bg-dark-surface-container border border-dark-outline-variant font-mono text-title-md text-dark-on-surface focus:border-electric-blue focus:ring-1 focus:ring-electric-blue focus:outline-none">
+                </div>
+                <button id="verify-sms-otp-btn" type="button" class="px-gutter-md py-2.5 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:bg-dark-primary">
+                  Verify Mobile
+                </button>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span id="attempts-left-text" class="font-body text-label-sm text-dark-on-surface-variant tabular-nums">Attempts remaining: 5 / 5</span>
+                <button id="resend-sms-btn" type="button" disabled class="font-label text-label-sm text-dark-outline cursor-not-allowed">
+                  Resend OTP in <span id="resend-cooldown">30</span>s
+                </button>
+              </div>
+            </div>
+            <p id="phone-feedback" class="hidden font-body text-label-sm text-dark-error" role="alert"></p>
+          </div>
+
+          <button id="complete-auth-btn" type="button" disabled class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-surface-container-highest text-dark-outline font-label text-label-lg cursor-not-allowed transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">lock</span>
+            <span>Verify Both Gmail &amp; Mobile to Continue</span>
+          </button>
+        </div>
+
+        <!-- PANEL 2: Existing Customer Sign In -->
+        <div id="panel-signin" class="hidden flex-col gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-dark-on-surface">Verified Gmail or Mobile</span>
+            <input type="email" placeholder="aarav.mehta@gmail.com" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2.5 font-body text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-dark-on-surface">Password</span>
+            <div class="relative flex items-center">
+              <input id="signin-pw" type="password" placeholder="Enter your password" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant pl-gutter-md pr-10 py-2.5 font-body text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+              <button type="button" id="toggle-signin-pw" aria-label="Toggle sign-in password visibility" class="absolute right-3 text-dark-on-surface-variant hover:text-dark-on-surface">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </label>
+          <button type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:bg-dark-primary">
+            <span>Sign In &amp; Load Booking Summary</span>
+          </button>
+        </div>
+
+        <!-- PANEL 3: Forgot Password -->
+        <div id="panel-forgot" class="hidden flex-col gap-gutter-md">
+          <p class="font-body text-body-md text-dark-on-surface-variant">
+            Enter your verified Gmail address to receive a time-limited password reset link and OTP.
+          </p>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-dark-on-surface">Registered Gmail address</span>
+            <input type="email" placeholder="yourname@gmail.com" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2.5 font-body text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+          </label>
+          <button type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-secondary-container text-dark-on-secondary-container font-label text-label-lg hover:bg-dark-primary hover:text-dark-on-primary">
+            <span>Send Password Reset Link</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Right: Active Trip & Security Assurance Card -->
+      <aside class="lg:col-span-5 flex flex-col gap-gutter-lg">
+        <div class="rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-md">
+            <div>
+              <span class="font-label text-label-sm uppercase tracking-wider text-dark-primary">Pending Reservation</span>
+              <h2 class="font-headline text-title-lg text-dark-on-surface mt-gutter-xs">Innova Crysta (Diesel)</h2>
+            </div>
+            <span class="px-gutter-sm py-1 rounded-full bg-warning/20 text-warning font-label text-label-sm">Awaiting Verification</span>
+          </div>
+
+          <dl class="flex flex-col gap-gutter-sm font-body text-body-md">
+            <div class="flex justify-between gap-gutter-sm">
+              <dt class="text-dark-on-surface-variant">Route</dt>
+              <dd class="text-dark-on-surface text-right">Mumbai Airport → Pune</dd>
+            </div>
+            <div class="flex justify-between gap-gutter-sm">
+              <dt class="text-dark-on-surface-variant">Dates</dt>
+              <dd class="font-mono text-dark-on-surface tabular-nums">18 Dec – 19 Dec 2026</dd>
+            </div>
+            <div class="flex justify-between gap-gutter-sm">
+              <dt class="text-dark-on-surface-variant">Distance &amp; Trip</dt>
+              <dd class="font-mono text-dark-on-surface tabular-nums">148 km · One Way</dd>
+            </div>
+            <div class="flex justify-between gap-gutter-sm pt-gutter-sm border-t border-dark-outline-variant">
+              <dt class="font-label text-label-lg text-dark-on-surface">Estimated Total</dt>
+              <dd class="font-mono text-title-lg text-dark-primary tabular-nums">₹5,639</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="rounded-lg bg-dark-surface-container-low border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-title-md text-dark-on-surface">Account Security Standards</h3>
+          <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-dark-on-surface-variant">
+            <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-success text-title-md" aria-hidden="true">check_circle</span><span>Hashed passwords &amp; HTTP-only session cookies</span></li>
+            <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-success text-title-md" aria-hidden="true">check_circle</span><span>5-minute OTP expiry &amp; rate-limited resend</span></li>
+            <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-success text-title-md" aria-hidden="true">check_circle</span><span>Vehicle availability locked only after confirmation</span></li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      let emailVerified = false;
+      let phoneVerified = false;
+      let smsAttempts = 5;
+      let expirySec = 299;
+      let cooldownSec = 30;
+      let expiryTimer = null;
+      let cooldownTimer = null;
+
+      function updateFinalBtn() {
+        const btn = document.getElementById('complete-auth-btn');
+        if (emailVerified && phoneVerified) {
+          btn.disabled = false;
+          btn.className = 'w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:bg-dark-primary transition-colors duration-state-change cursor-pointer';
+          btn.innerHTML = '<span class="material-symbols-outlined text-title-lg" aria-hidden="true">verified_user</span><span>Account Verified · Confirm Booking</span>';
+          btn.onclick = () => { window.location.href = '../confirmation/BookingConfirmation.html'; };
+        }
+      }
+
+      document.querySelectorAll('.auth-tab-btn').forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const target = tab.dataset.authTab;
+          document.querySelectorAll('.auth-tab-btn').forEach((t) => {
+            const active = t.dataset.authTab === target;
+            t.setAttribute('aria-selected', String(active));
+            t.className = 'auth-tab-btn px-gutter-md py-1.5 rounded font-label text-label-sm ' + (active ? 'bg-dark-primary-container text-dark-on-primary-container' : 'text-dark-on-surface-variant hover:text-dark-on-surface');
+          });
+          ['register', 'signin', 'forgot'].forEach((p) => {
+            const el = document.getElementById('panel-' + p);
+            el.classList.toggle('hidden', p !== target);
+            el.classList.toggle('flex', p === target);
+          });
+        });
+      });
+
+      document.getElementById('toggle-reg-pw').addEventListener('click', () => {
+        const inp = document.getElementById('reg-password');
+        inp.type = inp.type === 'password' ? 'text' : 'password';
+      });
+      document.getElementById('toggle-signin-pw').addEventListener('click', () => {
+        const inp = document.getElementById('signin-pw');
+        inp.type = inp.type === 'password' ? 'text' : 'password';
+      });
+
+      document.getElementById('send-email-otp-btn').addEventListener('click', () => {
+        const email = document.getElementById('email-input').value.trim();
+        const fb = document.getElementById('email-feedback');
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          fb.textContent = 'Please enter a valid email address.';
+          fb.classList.remove('hidden');
+          return;
+        }
+        fb.classList.add('hidden');
+        const row = document.getElementById('email-otp-row');
+        row.classList.remove('hidden');
+        row.classList.add('flex');
+      });
+
+      document.getElementById('verify-email-otp-btn').addEventListener('click', () => {
+        const code = document.getElementById('email-otp-input').value.trim();
+        const fb = document.getElementById('email-feedback');
+        if (code.length !== 6) {
+          fb.textContent = 'Enter the 6-digit code sent to your Gmail inbox.';
+          fb.classList.remove('hidden');
+          return;
+        }
+        fb.classList.add('hidden');
+        emailVerified = true;
+        const badge = document.getElementById('email-status-badge');
+        badge.textContent = 'Email Verified';
+        badge.className = 'px-gutter-sm py-1 rounded-full bg-success/20 text-success font-label text-label-sm';
+        updateFinalBtn();
+      });
+
+      function startTimers() {
+        clearInterval(expiryTimer);
+        clearInterval(cooldownTimer);
+        expirySec = 299;
+        cooldownSec = 30;
+        const resendBtn = document.getElementById('resend-sms-btn');
+        resendBtn.disabled = true;
+        resendBtn.className = 'font-label text-label-sm text-dark-outline cursor-not-allowed';
+
+        expiryTimer = setInterval(() => {
+          expirySec = Math.max(0, expirySec - 1);
+          const m = String(Math.floor(expirySec / 60)).padStart(2, '0');
+          const s = String(expirySec % 60).padStart(2, '0');
+          document.getElementById('otp-expiry-timer').textContent = `${m}:${s}`;
+        }, 1000);
+
+        cooldownTimer = setInterval(() => {
+          cooldownSec = Math.max(0, cooldownSec - 1);
+          const cdEl = document.getElementById('resend-cooldown');
+          if (cdEl) cdEl.textContent = String(cooldownSec);
+          if (cooldownSec === 0) {
+            clearInterval(cooldownTimer);
+            resendBtn.disabled = false;
+            resendBtn.className = 'font-label text-label-sm text-dark-primary hover:underline cursor-pointer';
+            resendBtn.textContent = 'Resend SMS OTP';
+          }
+        }, 1000);
+      }
+
+      document.getElementById('send-sms-otp-btn').addEventListener('click', () => {
+        const phone = document.getElementById('phone-input').value.trim();
+        const fb = document.getElementById('phone-feedback');
+        if (phone.length < 8) {
+          fb.textContent = 'Enter a valid mobile number.';
+          fb.classList.remove('hidden');
+          return;
+        }
+        fb.classList.add('hidden');
+        const row = document.getElementById('sms-otp-row');
+        row.classList.remove('hidden');
+        row.classList.add('flex');
+        startTimers();
+      });
+
+      const boxes = Array.from(document.querySelectorAll('.otp-box'));
+      boxes.forEach((box, idx) => {
+        box.addEventListener('input', () => {
+          box.value = box.value.replace(/\D/g, '').slice(0, 1);
+          if (box.value && idx < boxes.length - 1) boxes[idx + 1].focus();
+        });
+        box.addEventListener('keydown', (e) => {
+          if (e.key === 'Backspace' && !box.value && idx > 0) boxes[idx - 1].focus();
+        });
+      });
+
+      document.getElementById('verify-sms-otp-btn').addEventListener('click', () => {
+        const fb = document.getElementById('phone-feedback');
+        if (smsAttempts <= 0) {
+          fb.textContent = 'Maximum OTP attempts exceeded. Please request a new OTP.';
+          fb.classList.remove('hidden');
+          return;
+        }
+        const entered = boxes.map((b) => b.value).join('');
+        if (entered.length !== 6) {
+          smsAttempts -= 1;
+          document.getElementById('attempts-left-text').textContent = `Attempts remaining: ${smsAttempts} / 5`;
+          fb.textContent = 'Please enter all 6 digits of your SMS OTP.';
+          fb.classList.remove('hidden');
+          return;
+        }
+        fb.classList.add('hidden');
+        phoneVerified = true;
+        const badge = document.getElementById('phone-status-badge');
+        badge.textContent = 'Mobile Verified';
+        badge.className = 'px-gutter-sm py-1 rounded-full bg-success/20 text-success font-label text-label-sm';
+        updateFinalBtn();
+      });
+    })();
+  </script>
+
+
+</body></html>

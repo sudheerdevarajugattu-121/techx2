@@ -1,0 +1,6 @@
+{
+  "name": "TECHX TRAVELS (Y5'S)",
+  "description": "Precision intercity fleet booking, live highway route estimation, verified OTP dispatch, car owner portal, and admin verification console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

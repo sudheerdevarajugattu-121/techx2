@@ -1,0 +1,474 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Owner Login &amp; Complete Vehicle Onboarding — TECHX TRAVELS (Y5&#39;S)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b872fbb91d329345===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'electric-blue': '#00A8FF',
+        'metallic-silver': '#C2C7CE',
+        'success': '#34D399',
+        'on-success': '#003824',
+        'warning': '#FBBF24',
+        'on-warning': '#3D2900',
+        'dark-primary': '#95CCFF',
+        'dark-on-primary': '#003352',
+        'dark-primary-container': '#00A8FF',
+        'dark-on-primary-container': '#002B45',
+        'dark-secondary': '#A4CAF0',
+        'dark-on-secondary': '#013352',
+        'dark-secondary-container': '#214A6A',
+        'dark-on-secondary-container': '#CFE6FF',
+        'dark-tertiary': '#FFB877',
+        'dark-on-tertiary': '#4B2700',
+        'dark-tertiary-container': '#EC8701',
+        'dark-on-tertiary-container': '#3B1E00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F1419',
+        'dark-on-background': '#DEE3EA',
+        'dark-surface': '#0F1419',
+        'dark-surface-dim': '#0A0F14',
+        'dark-surface-bright': '#353A3F',
+        'dark-surface-container-lowest': '#0A0F14',
+        'dark-surface-container-low': '#171C21',
+        'dark-surface-container': '#1B2025',
+        'dark-surface-container-high': '#252A30',
+        'dark-surface-container-highest': '#30353B',
+        'dark-on-surface': '#DEE3EA',
+        'dark-surface-variant': '#3E4852',
+        'dark-on-surface-variant': '#BEC7D3',
+        'dark-outline': '#88929D',
+        'dark-outline-variant': '#3E4852',
+        'dark-inverse-surface': '#DEE3EA',
+        'dark-inverse-on-surface': '#171C21',
+        'dark-inverse-primary': '#006399',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Mulish:wght@600;700;800&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary-container selection:text-dark-on-primary-container">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Header with Enlarged Y5'S Emblem -->
+    <header class="sticky top-0 z-40 bg-dark-surface/90 backdrop-blur-md border-b border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+        <a href="../home/TechxTravelsHome.html" class="flex items-center gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded">
+          <div class="w-16 h-12 rounded-md bg-dark-surface-container-high border border-dark-outline-variant flex items-center justify-center shrink-0">
+            <svg width="52" height="34" viewBox="0 0 68 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M4 8L15 21V32M26 8L15 21" stroke="#00A8FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M45 8H32V19H40.5C44.5 19 46.5 21.5 46.5 25.5C46.5 29.5 44 32 40 32H31.5" stroke="#DEE3EA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M52 7V13M63 11.5C60.5 9 55 9.5 54 13C53 16.5 57 17.5 60 19C63 20.5 64 23.5 62.5 26.5C61 29.5 55.5 30 53 27.5" stroke="#95CCFF" stroke-width="3" stroke-linecap="round"></path>
+            </svg>
+          </div>
+          <div class="flex flex-col min-w-0">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="font-headline text-title-md sm:text-headline-md text-dark-on-surface tracking-tight">TECHX TRAVELS</span>
+              <span class="hidden sm:inline px-gutter-sm py-0.5 rounded bg-dark-secondary-container text-dark-on-secondary-container font-mono text-title-md">Y5&#39;S</span>
+            </div>
+            <span class="hidden sm:inline font-body text-label-sm text-dark-on-surface-variant">Car Owner Partner Onboarding</span>
+          </div>
+        </a>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="../owner-portal/CarOwnerPortal.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface hover:border-dark-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md text-electric-blue" aria-hidden="true">notifications_active</span>
+            <span>Owner Console (ON/OFF)</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md md:px-page-margin py-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+      <!-- Left: Car Owner Login & Complete Vehicle Onboarding Form -->
+      <section class="lg:col-span-8 rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md border-b border-dark-outline-variant pb-gutter-md">
+          <div>
+            <span class="font-label text-label-sm uppercase tracking-wider text-dark-primary">For Rent · Car Owner Access</span>
+            <h1 class="font-headline text-headline-md text-dark-on-surface mt-gutter-xs">Car Owner Login &amp; Vehicle Registration</h1>
+          </div>
+          <div role="tablist" aria-label="Car Owner Auth Mode" class="inline-flex rounded bg-dark-surface-container-lowest p-1 border border-dark-outline-variant">
+            <button type="button" role="tab" aria-selected="true" data-mode-tab="onboard" class="mode-tab-btn px-gutter-md py-1.5 rounded font-label text-label-sm bg-dark-primary-container text-dark-on-primary-container">Register &amp; Upload Docs</button>
+            <button type="button" role="tab" aria-selected="false" data-mode-tab="signin" class="mode-tab-btn px-gutter-md py-1.5 rounded font-label text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface">Owner Sign In</button>
+          </div>
+        </div>
+
+        <!-- TAB 1: New Car Owner Registration & Complete Document Upload -->
+        <div id="panel-onboard" class="flex flex-col gap-gutter-lg">
+
+          <!-- Section 1: Owner Identity & Phone Number Verification -->
+          <div class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md md:p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-electric-blue text-title-lg" aria-hidden="true">person_check</span>
+                <h2 class="font-headline text-title-lg text-dark-on-surface">1. Owner Details &amp; Phone OTP Verification</h2>
+              </div>
+              <span id="owner-phone-badge" class="px-gutter-sm py-1 rounded-full bg-dark-surface-container-high text-dark-on-surface-variant font-label text-label-sm">Phone Unverified</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-dark-on-surface">Owner full name</span>
+                <input id="owner-name" type="text" value="Vikram Patil" placeholder="Matches RC &amp; Aadhaar/PAN" class="w-full rounded bg-dark-surface-container border border-dark-outline-variant px-gutter-md py-2.5 font-body text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-dark-on-surface">Gmail address</span>
+                <input id="owner-email" type="email" value="vikram.patil.fleet@gmail.com" placeholder="owner@gmail.com" class="w-full rounded bg-dark-surface-container border border-dark-outline-variant px-gutter-md py-2.5 font-body text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+              </label>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-gutter-sm items-stretch sm:items-end">
+              <label class="flex flex-col gap-gutter-xs flex-1">
+                <span class="font-label text-label-lg text-dark-on-surface">Mobile number (for Trip Alerts &amp; OTP)</span>
+                <div class="flex gap-gutter-sm">
+                  <select aria-label="Country code" class="rounded bg-dark-surface-container border border-dark-outline-variant px-gutter-sm py-2.5 font-mono text-mono-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+                    <option value="+91">+91 (IN)</option>
+                    <option value="+971">+971 (AE)</option>
+                  </select>
+                  <input id="owner-phone" type="tel" inputmode="numeric" value="9820177430" placeholder="10-digit mobile number" class="flex-1 rounded bg-dark-surface-container border border-dark-outline-variant px-gutter-md py-2.5 font-mono text-mono-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+                </div>
+              </label>
+              <button id="send-owner-otp-btn" type="button" class="px-gutter-lg py-2.5 rounded bg-dark-secondary-container text-dark-on-secondary-container font-label text-label-lg hover:bg-dark-primary hover:text-dark-on-primary transition-colors duration-state-change">
+                Send SMS OTP
+              </button>
+            </div>
+
+            <div id="owner-otp-row" class="hidden flex-col sm:flex-row items-stretch sm:items-center gap-gutter-sm pt-gutter-xs border-t border-dark-outline-variant">
+              <input id="owner-otp-input" type="text" inputmode="numeric" maxlength="6" placeholder="Enter 6-digit OTP (demo: 551920)" class="flex-1 rounded bg-dark-surface-container border border-dark-outline-variant px-gutter-md py-2 font-mono text-mono-md text-dark-on-surface tracking-widest focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+              <button id="verify-owner-otp-btn" type="button" class="px-gutter-lg py-2 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:bg-dark-primary">
+                Verify Mobile Number
+              </button>
+            </div>
+            <p id="owner-otp-error" class="hidden font-body text-label-sm text-dark-error" role="alert"></p>
+          </div>
+
+          <!-- Section 2: Vehicle Number & Specifications -->
+          <div class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md md:p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-electric-blue text-title-lg" aria-hidden="true">directions_car</span>
+              <h2 class="font-headline text-title-lg text-dark-on-surface">2. Complete Vehicle &amp; Driver Details</h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-dark-on-surface">Vehicle number (Plate)</span>
+                <input id="vehicle-number" type="text" value="MH 12 TX 4589" placeholder="MH 12 TX 4589" class="w-full rounded bg-dark-surface-container border border-dark-outline-variant px-gutter-md py-2.5 font-mono text-mono-md text-dark-on-surface uppercase focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-dark-on-surface">Car model</span>
+                <select id="vehicle-model" class="w-full rounded bg-dark-surface-container border border-dark-outline-variant px-gutter-md py-2.5 font-body text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+                  <option>Innova Crysta</option>
+                  <option>Ertiga</option>
+                  <option>Swift</option>
+                  <option>Creta</option>
+                  <option>Aura</option>
+                  <option>XUV700</option>
+                  <option>XUV500</option>
+                  <option>Scorpio</option>
+                  <option>Kia Sonet</option>
+                  <option>XL6</option>
+                  <option>Punch</option>
+                  <option value="other">Other / New Vehicle Model</option>
+                </select>
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-dark-on-surface">Fuel variant</span>
+                <select id="vehicle-fuel" class="w-full rounded bg-dark-surface-container border border-dark-outline-variant px-gutter-md py-2.5 font-body text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+                  <option>Diesel</option>
+                  <option>Petrol</option>
+                  <option>CNG</option>
+                </select>
+              </label>
+            </div>
+
+            <div id="custom-model-row" class="hidden grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-dark-on-surface">New vehicle make &amp; model</span>
+                <input id="custom-model-input" type="text" placeholder="e.g. Toyota Fortuner Legender or Force Urbania" class="w-full rounded bg-dark-surface-container border border-dark-outline-variant px-gutter-md py-2.5 font-body text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-dark-on-surface">Passenger capacity</span>
+                <input type="number" min="4" max="50" value="7" class="w-full rounded bg-dark-surface-container border border-dark-outline-variant px-gutter-md py-2.5 font-mono text-mono-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+              </label>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-dark-on-surface">Model year</span>
+                <input type="number" min="2018" max="2026" value="2024" class="w-full rounded bg-dark-surface-container border border-dark-outline-variant px-gutter-md py-2.5 font-mono text-mono-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-dark-on-surface">Chauffeur name</span>
+                <input type="text" value="Rajesh Shinde" placeholder="Driver full name" class="w-full rounded bg-dark-surface-container border border-dark-outline-variant px-gutter-md py-2.5 font-body text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-dark-on-surface">Driving license no.</span>
+                <input type="text" value="MH12 20190048210" placeholder="DL number" class="w-full rounded bg-dark-surface-container border border-dark-outline-variant px-gutter-md py-2.5 font-mono text-mono-md text-dark-on-surface uppercase focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+              </label>
+            </div>
+          </div>
+
+          <!-- Section 3: Required Document & Car Photo Uploads -->
+          <div class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md md:p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-electric-blue text-title-lg" aria-hidden="true">upload_file</span>
+              <h2 class="font-headline text-title-lg text-dark-on-surface">3. Upload Registration Papers &amp; Car Photos</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+              <!-- Upload 1: Registration Papers (RC) -->
+              <label class="rounded-md bg-dark-surface-container border border-dashed border-dark-outline hover:border-electric-blue p-gutter-md flex flex-col items-center text-center gap-gutter-xs cursor-pointer transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-dark-primary text-headline-md" aria-hidden="true">description</span>
+                <span class="font-headline text-title-md text-dark-on-surface">Registration Papers (RC)</span>
+                <span id="rc-file-label" class="font-body text-label-sm text-dark-on-surface-variant">Upload RC PDF or JPG/PNG</span>
+                <input id="rc-upload" type="file" accept=".pdf,image/*" class="sr-only">
+              </label>
+
+              <!-- Upload 2: Car Exterior & Interior Photo -->
+              <label class="rounded-md bg-dark-surface-container border border-dashed border-dark-outline hover:border-electric-blue p-gutter-md flex flex-col items-center text-center gap-gutter-xs cursor-pointer transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-dark-primary text-headline-md" aria-hidden="true">add_a_photo</span>
+                <span class="font-headline text-title-md text-dark-on-surface">Upload Car Pictures</span>
+                <span id="car-pic-label" class="font-body text-label-sm text-dark-on-surface-variant">Front, side &amp; cabin photos</span>
+                <input id="car-pic-upload" type="file" accept="image/*" multiple class="sr-only">
+              </label>
+
+              <!-- Upload 3: Commercial Insurance & Permit -->
+              <label class="rounded-md bg-dark-surface-container border border-dashed border-dark-outline hover:border-electric-blue p-gutter-md flex flex-col items-center text-center gap-gutter-xs cursor-pointer transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-dark-primary text-headline-md" aria-hidden="true">verified</span>
+                <span class="font-headline text-title-md text-dark-on-surface">Insurance &amp; Permit</span>
+                <span id="ins-file-label" class="font-body text-label-sm text-dark-on-surface-variant">Valid policy &amp; tourist permit</span>
+                <input id="ins-upload" type="file" accept=".pdf,image/*" class="sr-only">
+              </label>
+            </div>
+          </div>
+
+          <button id="submit-onboarding-btn" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:bg-dark-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">task_alt</span>
+            <span>Submit Car &amp; Documents for Y5&#39;S Verification</span>
+          </button>
+
+          <div id="onboarding-success" class="hidden rounded-md bg-success/20 border border-success p-gutter-md flex flex-wrap items-center justify-between gap-gutter-md" role="status">
+            <div>
+              <p class="font-headline text-title-md text-success">Application Submitted · Ready for Owner Console</p>
+              <p class="font-body text-body-md text-dark-on-surface">Your vehicle details, RC papers, and photos are logged. Use the top ON/OFF switch in the Owner Console to grab trips.</p>
+            </div>
+            <a href="../owner-portal/CarOwnerPortal.html" class="px-gutter-md py-2 rounded bg-success text-on-success font-label text-label-lg">Open Owner Console →</a>
+          </div>
+        </div>
+
+        <!-- TAB 2: Existing Car Owner Sign In -->
+        <div id="panel-signin" class="hidden flex-col gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-dark-on-surface">Registered Owner Mobile or Email</span>
+            <input type="text" placeholder="+91 98201 77430" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2.5 font-mono text-mono-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-dark-on-surface">Password</span>
+            <input type="password" placeholder="Enter owner password" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2.5 font-body text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+          </label>
+          <a href="../owner-portal/CarOwnerPortal.html" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:bg-dark-primary">
+            <span>Sign In &amp; Go to ON/OFF Trip Console</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Right: Live Car Photo Preview & Verification Checklist -->
+      <aside class="lg:col-span-4 flex flex-col gap-gutter-lg">
+        <div class="rounded-lg bg-dark-surface-container border border-dark-outline-variant overflow-hidden">
+          <div class="h-44 bg-dark-surface-container-lowest overflow-hidden">
+            <img id="car-preview-img" src="https://lh3.googleusercontent.com/aida/ALJJyrCu_ejbZUTHxhA_GQ0OLoYaDEQoSp-7Bzlr2UFtxuSa9PwPa5tLBZhKLTWyreuPP_HNC6RHZr8-lR3kYZZrlgegIEzLvCxfJp1r0Rg7kahRfP7xiPGwcQuf7ISE6BHOBalcVS3btFCNNBDYGPbFewtORe19Rr_5eGnMIvdOgXTL7VRR0vmlEG1U5XQtU_E-6oTqA75sp_r3YqA-TK6CnLj80-AzfmKY62BCzOtKAylbRgYpq3WyKQ" alt="Uploaded car preview" class="w-full h-full object-cover" data-stitch-original-src="f024a3ea941d650c===../../images/car_suv_fleet.jpg">
+          </div>
+          <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm uppercase tracking-wider text-dark-primary">Vehicle Card Preview</span>
+            <h2 id="preview-title" class="font-headline text-title-lg text-dark-on-surface">Innova Crysta · Diesel</h2>
+            <p id="preview-plate" class="font-mono text-mono-md text-dark-on-surface-variant">Plate: MH 12 TX 4589</p>
+          </div>
+        </div>
+
+        <div class="rounded-lg bg-dark-surface-container-low border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-title-md text-dark-on-surface">Verification Checklist</h3>
+          <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-dark-on-surface-variant">
+            <li id="chk-phone" class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-dark-outline text-title-md" aria-hidden="true">radio_button_unchecked</span><span>Phone number verified via SMS OTP</span></li>
+            <li id="chk-rc" class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-dark-outline text-title-md" aria-hidden="true">radio_button_unchecked</span><span>Registration papers (RC) uploaded</span></li>
+            <li id="chk-pic" class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-dark-outline text-title-md" aria-hidden="true">radio_button_unchecked</span><span>Car exterior &amp; interior photo uploaded</span></li>
+            <li id="chk-ins" class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-dark-outline text-title-md" aria-hidden="true">radio_button_unchecked</span><span>Commercial insurance &amp; permit uploaded</span></li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      document.querySelectorAll('.mode-tab-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = btn.dataset.modeTab;
+          document.querySelectorAll('.mode-tab-btn').forEach((b) => {
+            const active = b.dataset.modeTab === target;
+            b.setAttribute('aria-selected', String(active));
+            b.className = 'mode-tab-btn px-gutter-md py-1.5 rounded font-label text-label-sm ' + (active ? 'bg-dark-primary-container text-dark-on-primary-container' : 'text-dark-on-surface-variant hover:text-dark-on-surface');
+          });
+          document.getElementById('panel-onboard').classList.toggle('hidden', target !== 'onboard');
+          document.getElementById('panel-onboard').classList.toggle('flex', target === 'onboard');
+          document.getElementById('panel-signin').classList.toggle('hidden', target !== 'signin');
+          document.getElementById('panel-signin').classList.toggle('flex', target === 'signin');
+        });
+      });
+
+      document.getElementById('send-owner-otp-btn').addEventListener('click', () => {
+        const row = document.getElementById('owner-otp-row');
+        row.classList.remove('hidden');
+        row.classList.add('flex');
+      });
+
+      function markDone(elId, labelText) {
+        const el = document.getElementById(elId);
+        if (!el) return;
+        el.innerHTML = `<span class="material-symbols-outlined text-success text-title-md" aria-hidden="true">check_circle</span><span class="text-dark-on-surface">${labelText}</span>`;
+      }
+
+      document.getElementById('verify-owner-otp-btn').addEventListener('click', () => {
+        const code = document.getElementById('owner-otp-input').value.trim();
+        const err = document.getElementById('owner-otp-error');
+        if (code.length !== 6) {
+          err.textContent = 'Please enter the 6-digit SMS OTP sent to your mobile.';
+          err.classList.remove('hidden');
+          return;
+        }
+        err.classList.add('hidden');
+        const badge = document.getElementById('owner-phone-badge');
+        badge.textContent = 'Phone Verified';
+        badge.className = 'px-gutter-sm py-1 rounded-full bg-success/20 text-success font-label text-label-sm';
+        markDone('chk-phone', 'Phone number verified via SMS OTP');
+      });
+
+      document.getElementById('rc-upload').addEventListener('change', (e) => {
+        const file = e.target.files[0];
+        if (file) {
+          document.getElementById('rc-file-label').textContent = `Uploaded: ${file.name}`;
+          markDone('chk-rc', 'Registration papers (RC) uploaded');
+        }
+      });
+
+      document.getElementById('car-pic-upload').addEventListener('change', (e) => {
+        const files = e.target.files;
+        if (files && files.length > 0) {
+          document.getElementById('car-pic-label').textContent = `${files.length} photo(s) selected`;
+          markDone('chk-pic', 'Car exterior & interior photo uploaded');
+          const url = URL.createObjectURL(files[0]);
+          document.getElementById('car-preview-img').src = url;
+        }
+      });
+
+      document.getElementById('ins-upload').addEventListener('change', (e) => {
+        const file = e.target.files[0];
+        if (file) {
+          document.getElementById('ins-file-label').textContent = `Uploaded: ${file.name}`;
+          markDone('chk-ins', 'Commercial insurance & permit uploaded');
+        }
+      });
+
+      function syncPreview() {
+        const sel = document.getElementById('vehicle-model').value;
+        const customRow = document.getElementById('custom-model-row');
+        const isOther = sel === 'other';
+        customRow.classList.toggle('hidden', !isOther);
+        customRow.classList.toggle('grid', isOther);
+        const m = isOther ? (document.getElementById('custom-model-input').value.trim() || 'New Custom Vehicle') : sel;
+        const f = document.getElementById('vehicle-fuel').value;
+        const p = document.getElementById('vehicle-number').value.toUpperCase();
+        document.getElementById('preview-title').textContent = `${m} · ${f}`;
+        document.getElementById('preview-plate').textContent = `Plate: ${p}`;
+      }
+      document.getElementById('vehicle-model').addEventListener('change', syncPreview);
+      document.getElementById('custom-model-input').addEventListener('input', syncPreview);
+      document.getElementById('vehicle-fuel').addEventListener('change', syncPreview);
+      document.getElementById('vehicle-number').addEventListener('input', syncPreview);
+
+      document.getElementById('submit-onboarding-btn').addEventListener('click', () => {
+        const ok = document.getElementById('onboarding-success');
+        ok.classList.remove('hidden');
+        ok.classList.add('flex');
+      });
+    })();
+  </script>
+
+
+</body></html>

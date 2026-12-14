@@ -1,0 +1,367 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Vehicle Verification &amp; Fleet Console — TECHX TRAVELS (Y5&#39;S)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b872fbb91d329345===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'electric-blue': '#00A8FF',
+        'metallic-silver': '#C2C7CE',
+        'success': '#34D399',
+        'on-success': '#003824',
+        'warning': '#FBBF24',
+        'on-warning': '#3D2900',
+        'dark-primary': '#95CCFF',
+        'dark-on-primary': '#003352',
+        'dark-primary-container': '#00A8FF',
+        'dark-on-primary-container': '#002B45',
+        'dark-secondary': '#A4CAF0',
+        'dark-on-secondary': '#013352',
+        'dark-secondary-container': '#214A6A',
+        'dark-on-secondary-container': '#CFE6FF',
+        'dark-tertiary': '#FFB877',
+        'dark-on-tertiary': '#4B2700',
+        'dark-tertiary-container': '#EC8701',
+        'dark-on-tertiary-container': '#3B1E00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F1419',
+        'dark-on-background': '#DEE3EA',
+        'dark-surface': '#0F1419',
+        'dark-surface-dim': '#0A0F14',
+        'dark-surface-bright': '#353A3F',
+        'dark-surface-container-lowest': '#0A0F14',
+        'dark-surface-container-low': '#171C21',
+        'dark-surface-container': '#1B2025',
+        'dark-surface-container-high': '#252A30',
+        'dark-surface-container-highest': '#30353B',
+        'dark-on-surface': '#DEE3EA',
+        'dark-surface-variant': '#3E4852',
+        'dark-on-surface-variant': '#BEC7D3',
+        'dark-outline': '#88929D',
+        'dark-outline-variant': '#3E4852',
+        'dark-inverse-surface': '#DEE3EA',
+        'dark-inverse-on-surface': '#171C21',
+        'dark-inverse-primary': '#006399',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Mulish:wght@600;700;800&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary-container selection:text-dark-on-primary-container">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Admin Header with Enlarged Y5'S Emblem -->
+    <header class="sticky top-0 z-40 bg-dark-surface/90 backdrop-blur-md border-b border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+        <a href="../home/TechxTravelsHome.html" class="flex items-center gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded">
+          <div class="w-16 h-12 rounded-md bg-dark-surface-container-high border border-dark-outline-variant flex items-center justify-center shrink-0">
+            <svg width="52" height="34" viewBox="0 0 68 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M4 8L15 21V32M26 8L15 21" stroke="#00A8FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M45 8H32V19H40.5C44.5 19 46.5 21.5 46.5 25.5C46.5 29.5 44 32 40 32H31.5" stroke="#DEE3EA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M52 7V13M63 11.5C60.5 9 55 9.5 54 13C53 16.5 57 17.5 60 19C63 20.5 64 23.5 62.5 26.5C61 29.5 55.5 30 53 27.5" stroke="#95CCFF" stroke-width="3" stroke-linecap="round"></path>
+            </svg>
+          </div>
+          <div class="flex flex-col min-w-0">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="font-headline text-title-md sm:text-headline-md text-dark-on-surface tracking-tight">TECHX TRAVELS</span>
+              <span class="hidden sm:inline px-gutter-sm py-0.5 rounded bg-dark-secondary-container text-dark-on-secondary-container font-mono text-title-md">Y5&#39;S</span>
+            </div>
+            <span class="hidden sm:inline font-body text-label-sm text-dark-on-surface-variant">Admin Dispatch &amp; Vehicle Verification</span>
+          </div>
+        </a>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <span class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-dark-secondary-container text-dark-on-secondary-container font-label text-label-sm">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">admin_panel_settings</span>
+            <span>Authorized Admin</span>
+          </span>
+          <a href="../home/TechxTravelsHome.html" class="px-gutter-md py-2 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface hover:border-dark-primary font-label text-label-lg">
+            <span>Public Fleet</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md md:px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Top KPI Strip -->
+      <section aria-label="Admin Telemetry" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+        <article class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg">
+          <span class="font-label text-label-sm uppercase tracking-wider text-dark-on-surface-variant">Pending Owner Vehicles</span>
+          <p id="kpi-pending-count" class="font-mono text-headline-lg text-warning tabular-nums mt-gutter-xs">2</p>
+        </article>
+        <article class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg">
+          <span class="font-label text-label-sm uppercase tracking-wider text-dark-on-surface-variant">Live Website Fleet</span>
+          <p id="kpi-live-count" class="font-mono text-headline-lg text-dark-primary tabular-nums mt-gutter-xs">14</p>
+        </article>
+        <article class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg">
+          <span class="font-label text-label-sm uppercase tracking-wider text-dark-on-surface-variant">Active Bookings</span>
+          <p class="font-mono text-headline-lg text-success tabular-nums mt-gutter-xs">18</p>
+        </article>
+        <article class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg">
+          <span class="font-label text-label-sm uppercase tracking-wider text-dark-on-surface-variant">Monthly Revenue</span>
+          <p class="font-mono text-headline-lg text-dark-on-surface tabular-nums mt-gutter-xs">₹4,82,900</p>
+        </article>
+      </section>
+
+      <!-- Main Split: Pending New Vehicle Approvals + Pricing Config -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Left: Pending Owner Vehicle Submissions (Verify & Add to Website) -->
+        <section class="lg:col-span-8 flex flex-col gap-gutter-lg">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <div>
+              <h1 class="font-headline text-headline-md text-dark-on-surface">New Owner Vehicle Submissions</h1>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Inspect RC papers, car photos, and phone verification before publishing new vehicles to the website.</p>
+            </div>
+          </div>
+
+          <div id="pending-vehicles-list" class="flex flex-col gap-gutter-lg">
+            <!-- Submission 1: New Custom Vehicle (Toyota Fortuner) -->
+            <article id="sub-1" class="rounded-lg bg-dark-surface-container border border-warning p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-start justify-between gap-gutter-md border-b border-dark-outline-variant pb-gutter-md">
+                <div class="flex items-center gap-gutter-md">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCu_ejbZUTHxhA_GQ0OLoYaDEQoSp-7Bzlr2UFtxuSa9PwPa5tLBZhKLTWyreuPP_HNC6RHZr8-lR3kYZZrlgegIEzLvCxfJp1r0Rg7kahRfP7xiPGwcQuf7ISE6BHOBalcVS3btFCNNBDYGPbFewtORe19Rr_5eGnMIvdOgXTL7VRR0vmlEG1U5XQtU_E-6oTqA75sp_r3YqA-TK6CnLj80-AzfmKY62BCzOtKAylbRgYpq3WyKQ" alt="Toyota Fortuner Legender" class="w-24 h-16 rounded object-cover bg-dark-surface-container-lowest" data-stitch-original-src="f024a3ea941d650c===../../images/car_suv_fleet.jpg">
+                  <div>
+                    <div class="flex flex-wrap items-center gap-gutter-sm">
+                      <span class="px-gutter-sm py-0.5 rounded-full bg-warning/20 text-warning font-label text-label-sm">NEW MODEL SUBMISSION</span>
+                      <span class="font-mono text-mono-sm text-dark-primary">MH 01 EX 9012</span>
+                    </div>
+                    <h2 class="font-headline text-title-lg text-dark-on-surface mt-gutter-xs">Toyota Fortuner Legender (Diesel)</h2>
+                    <p class="font-body text-body-md text-dark-on-surface-variant">7 Seats · 4 Bags · Dual-Zone AC · Submitted by Karan Deshmukh</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Document Verification Badges -->
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-1 rounded bg-success/20 text-success font-label text-label-sm"><span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>Phone OTP Verified</span>
+                <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-1 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface font-label text-label-sm"><span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">description</span>RC_Fortuner_9012.pdf</span>
+                <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-1 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface font-label text-label-sm"><span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">photo_library</span>3 Car Photos</span>
+                <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-1 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface font-label text-label-sm"><span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">verified</span>Insurance Valid 2027</span>
+              </div>
+
+              <!-- Admin Rate Assignment before Publishing -->
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md bg-dark-surface-container-low rounded p-gutter-md border border-dark-outline-variant">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant">Assign Rate (₹/km)</span>
+                  <input type="number" value="28" class="sub-rate rounded bg-dark-surface-container border border-dark-outline-variant px-gutter-sm py-1.5 font-mono text-mono-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant">Min. KM Rule</span>
+                  <input type="number" value="200" class="rounded bg-dark-surface-container border border-dark-outline-variant px-gutter-sm py-1.5 font-mono text-mono-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant">Website Category</span>
+                  <select class="rounded bg-dark-surface-container border border-dark-outline-variant px-gutter-sm py-1.5 font-body text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+                    <option>Cars (Luxury SUV)</option>
+                    <option>Buses (Coach)</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-gutter-md">
+                <button type="button" data-approve-id="sub-1" data-vehicle-name="Toyota Fortuner Legender" data-plate="MH 01 EX 9012" class="approve-btn flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:bg-dark-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">publish</span>
+                  <span>Verify &amp; Publish to Website</span>
+                </button>
+                <button type="button" data-reject-id="sub-1" class="reject-btn px-gutter-lg py-2.5 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-error hover:border-dark-error font-label text-label-lg">
+                  Reject Submission
+                </button>
+              </div>
+            </article>
+
+            <!-- Submission 2: Force Urbania 17-Seater -->
+            <article id="sub-2" class="rounded-lg bg-dark-surface-container border border-warning p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-start justify-between gap-gutter-md border-b border-dark-outline-variant pb-gutter-md">
+                <div class="flex items-center gap-gutter-md">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCBivh00J-Qe6N-7HNfOCblm6NqCiFAskwmV1pHzWN9EKuXEVojyi7xE0PpEEP2ZmkOHhSiFRcBWRmHLph53PEvpvFwIP2kVeeRL_oBhZMgyF4KpJer-4DRZEwiHxO30IRwJy3-Cj7Vh2TvJk1C2avrxjVFbVFfaL5cmLIpVw-ekakLBarPTuGaJAPusC85BpZhAYCzPqsKjgJTwEQ8sp7NQznQgeD7bptaAY60LbU0daLIzv4LsAXkCw" alt="Force Urbania 17-Seater" class="w-24 h-16 rounded object-cover bg-dark-surface-container-lowest" data-stitch-original-src="37adce45049a3c9a===../../images/bus_luxury_coach.jpg">
+                  <div>
+                    <div class="flex flex-wrap items-center gap-gutter-sm">
+                      <span class="px-gutter-sm py-0.5 rounded-full bg-warning/20 text-warning font-label text-label-sm">NEW COACH SUBMISSION</span>
+                      <span class="font-mono text-mono-sm text-dark-primary">MH 14 UR 3304</span>
+                    </div>
+                    <h2 class="font-headline text-title-lg text-dark-on-surface mt-gutter-xs">Force Urbania 17-Seater AC (Diesel)</h2>
+                    <p class="font-body text-body-md text-dark-on-surface-variant">17 Seats · 17 Bags · Roof AC · Submitted by Snehal Travels</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-1 rounded bg-success/20 text-success font-label text-label-sm"><span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>Phone OTP Verified</span>
+                <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-1 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface font-label text-label-sm"><span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">description</span>RC_Urbania_3304.pdf</span>
+                <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-1 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface font-label text-label-sm"><span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">photo_library</span>4 Coach Photos</span>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-gutter-md">
+                <button type="button" data-approve-id="sub-2" data-vehicle-name="Force Urbania 17-Seater AC" data-plate="MH 14 UR 3304" class="approve-btn flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:bg-dark-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">publish</span>
+                  <span>Verify &amp; Publish to Website</span>
+                </button>
+                <button type="button" data-reject-id="sub-2" class="reject-btn px-gutter-lg py-2.5 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-error hover:border-dark-error font-label text-label-lg">
+                  Reject Submission
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Newly Published to Website Section -->
+          <div class="rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-title-lg text-dark-on-surface">Published Fleet Additions (Live on Website)</h2>
+            <div id="published-fleet-list" class="flex flex-col gap-gutter-sm">
+              <div class="rounded bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm">
+                <div>
+                  <p class="font-headline text-title-md text-dark-on-surface">Innova Crysta (Diesel) · MH 12 TX 4589</p>
+                  <p class="font-body text-label-sm text-dark-on-surface-variant">Verified by Admin · ₹20/km · Min 200 km</p>
+                </div>
+                <span class="px-gutter-sm py-1 rounded-full bg-dark-error-container text-dark-on-error-container font-label text-label-sm">Booked until 19 Dec</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Right: Admin Global Pricing & Policy Configuration -->
+        <aside class="lg:col-span-4 rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-title-lg text-dark-on-surface border-b border-dark-outline-variant pb-gutter-sm">Global Pricing &amp; Tax Rules</h2>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-dark-on-surface">Car Driver Allowance (₹/day)</span>
+            <input type="number" value="400" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2 font-mono text-mono-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-dark-on-surface">Bus Driver Allowance (₹/day)</span>
+            <input type="number" value="1000" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2 font-mono text-mono-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-dark-on-surface">Applicable GST (%)</span>
+            <input type="number" value="5" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2 font-mono text-mono-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+          </label>
+          <button id="save-rules-btn" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded bg-dark-secondary-container text-dark-on-secondary-container font-label text-label-lg hover:bg-dark-primary hover:text-dark-on-primary transition-colors duration-state-change">
+            <span>Save Pricing Rules</span>
+          </button>
+          <p id="rules-toast" class="hidden font-body text-label-sm text-success" role="status">Pricing configuration updated across website calculator.</p>
+        </aside>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      let pendingCount = 2;
+      let liveCount = 14;
+
+      function updateCounts() {
+        document.getElementById('kpi-pending-count').textContent = String(pendingCount);
+        document.getElementById('kpi-live-count').textContent = String(liveCount);
+      }
+
+      document.addEventListener('click', (e) => {
+        const appBtn = e.target.closest('.approve-btn');
+        if (appBtn) {
+          const card = document.getElementById(appBtn.dataset.approveId);
+          if (card) {
+            card.remove();
+            pendingCount = Math.max(0, pendingCount - 1);
+            liveCount += 1;
+            updateCounts();
+            const row = document.createElement('div');
+            row.className = 'rounded bg-dark-surface-container-low border border-success p-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm';
+            row.innerHTML = `<div><p class="font-headline text-title-md text-dark-on-surface">${appBtn.dataset.vehicleName} · ${appBtn.dataset.plate}</p><p class="font-body text-label-sm text-success">Verified &amp; Added to TECHX TRAVELS Website</p></div><span class="px-gutter-sm py-1 rounded-full bg-success/20 text-success font-label text-label-sm">Live &amp; Available</span>`;
+            document.getElementById('published-fleet-list').prepend(row);
+          }
+          return;
+        }
+        const rejBtn = e.target.closest('.reject-btn');
+        if (rejBtn) {
+          const card = document.getElementById(rejBtn.dataset.rejectId);
+          if (card) {
+            card.remove();
+            pendingCount = Math.max(0, pendingCount - 1);
+            updateCounts();
+          }
+        }
+      });
+
+      document.getElementById('save-rules-btn').addEventListener('click', () => {
+        document.getElementById('rules-toast').classList.remove('hidden');
+      });
+    })();
+  </script>
+
+
+</body></html>

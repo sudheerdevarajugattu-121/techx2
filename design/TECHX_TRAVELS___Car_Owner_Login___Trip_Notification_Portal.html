@@ -1,0 +1,585 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Owner Login &amp; Trip Notification Portal — TECHX TRAVELS (Y5&#39;S)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b872fbb91d329345===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'electric-blue': '#00A8FF',
+        'metallic-silver': '#C2C7CE',
+        'success': '#34D399',
+        'on-success': '#003824',
+        'warning': '#FBBF24',
+        'on-warning': '#3D2900',
+        'dark-primary': '#95CCFF',
+        'dark-on-primary': '#003352',
+        'dark-primary-container': '#00A8FF',
+        'dark-on-primary-container': '#002B45',
+        'dark-secondary': '#A4CAF0',
+        'dark-on-secondary': '#013352',
+        'dark-secondary-container': '#214A6A',
+        'dark-on-secondary-container': '#CFE6FF',
+        'dark-tertiary': '#FFB877',
+        'dark-on-tertiary': '#4B2700',
+        'dark-tertiary-container': '#EC8701',
+        'dark-on-tertiary-container': '#3B1E00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F1419',
+        'dark-on-background': '#DEE3EA',
+        'dark-surface': '#0F1419',
+        'dark-surface-dim': '#0A0F14',
+        'dark-surface-bright': '#353A3F',
+        'dark-surface-container-lowest': '#0A0F14',
+        'dark-surface-container-low': '#171C21',
+        'dark-surface-container': '#1B2025',
+        'dark-surface-container-high': '#252A30',
+        'dark-surface-container-highest': '#30353B',
+        'dark-on-surface': '#DEE3EA',
+        'dark-surface-variant': '#3E4852',
+        'dark-on-surface-variant': '#BEC7D3',
+        'dark-outline': '#88929D',
+        'dark-outline-variant': '#3E4852',
+        'dark-inverse-surface': '#DEE3EA',
+        'dark-inverse-on-surface': '#171C21',
+        'dark-inverse-primary': '#006399',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Mulish:wght@600;700;800&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary-container selection:text-dark-on-primary-container">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Header with Prominent Car Owner ON / OFF Switch -->
+    <header class="sticky top-0 z-40 bg-dark-surface/90 backdrop-blur-md border-b border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+        <a href="../home/TechxTravelsHome.html" class="flex items-center gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded">
+          <div class="w-16 h-12 rounded-md bg-dark-surface-container-high border border-dark-outline-variant flex items-center justify-center shrink-0">
+            <svg width="52" height="34" viewBox="0 0 68 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M4 8L15 21V32M26 8L15 21" stroke="#00A8FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M45 8H32V19H40.5C44.5 19 46.5 21.5 46.5 25.5C46.5 29.5 44 32 40 32H31.5" stroke="#DEE3EA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M52 7V13M63 11.5C60.5 9 55 9.5 54 13C53 16.5 57 17.5 60 19C63 20.5 64 23.5 62.5 26.5C61 29.5 55.5 30 53 27.5" stroke="#95CCFF" stroke-width="3" stroke-linecap="round"></path>
+            </svg>
+          </div>
+          <div class="flex flex-col min-w-0">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="font-headline text-title-md sm:text-headline-md text-dark-on-surface tracking-tight">TECHX TRAVELS</span>
+              <span class="hidden sm:inline px-gutter-sm py-0.5 rounded bg-dark-secondary-container text-dark-on-secondary-container font-mono text-title-md">Y5&#39;S</span>
+            </div>
+            <span class="hidden sm:inline font-body text-label-sm text-dark-on-surface-variant">Car Owner Partner Console</span>
+          </div>
+        </a>
+
+        <!-- Prominent Top ON / OFF Availability Switch -->
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <div class="flex items-center gap-gutter-sm px-gutter-md py-2 rounded-full bg-dark-surface-container-high border border-dark-outline-variant">
+            <span id="owner-status-dot" class="w-2.5 h-2.5 rounded-full bg-success" aria-hidden="true"></span>
+            <span id="owner-status-label" class="hidden sm:inline font-label text-label-lg text-dark-on-surface">Trip Alerts: ON</span>
+            <button id="owner-availability-toggle" type="button" role="switch" aria-checked="true" aria-label="Toggle car availability ON or OFF" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1 rounded-full bg-success text-on-success font-label text-label-sm transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+              <span id="toggle-btn-text">ON</span>
+            </button>
+          </div>
+
+          <a href="../home/TechxTravelsHome.html" class="hidden md:inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface hover:border-dark-primary font-label text-label-lg">
+            <span>Customer Site</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md md:px-page-margin py-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+      <!-- Top Summary: Car Owner Earnings from TECHX TRAVELS -->
+      <section aria-label="Car Owner Earnings Summary" class="lg:col-span-12 rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+          <div>
+            <span class="font-label text-label-sm uppercase tracking-wider text-dark-primary">Partner Earnings · Y5&#39;S Fleet</span>
+            <h2 class="font-headline text-headline-md text-dark-on-surface mt-gutter-xs">Your Earnings from TECHX TRAVELS</h2>
+          </div>
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-success/15 border border-success/40 text-success font-label text-label-sm">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_balance_wallet</span>
+            <span>Direct Bank Payouts · Every Monday</span>
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+          <div class="rounded bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-dark-on-surface-variant">Total Earned</span>
+            <p id="owner-total-earned" class="font-headline text-headline-md text-dark-primary tabular-nums">₹1,48,650</p>
+            <span class="font-body text-label-sm text-success">Net owner share after platform fee</span>
+          </div>
+
+          <div class="rounded bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-dark-on-surface-variant">This Month (Dec 2026)</span>
+            <p id="owner-month-earned" class="font-headline text-headline-md text-dark-on-surface tabular-nums">₹34,200</p>
+            <span class="font-body text-label-sm text-dark-on-surface-variant">+18% vs last month</span>
+          </div>
+
+          <div class="rounded bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-dark-on-surface-variant">Completed Trips</span>
+            <p id="owner-completed-trips" class="font-headline text-headline-md text-dark-on-surface tabular-nums">24 Trips</p>
+            <span class="font-body text-label-sm text-dark-on-surface-variant">4,860 km driven on Y5&#39;S</span>
+          </div>
+
+          <div class="rounded bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-dark-on-surface-variant">Pending Payout</span>
+            <p id="owner-pending-payout" class="font-headline text-headline-md text-warning tabular-nums">₹5,240</p>
+            <span class="font-body text-label-sm text-dark-on-surface-variant">Clears on next completed trip</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Left Column: Car Owner Login & Keep Your Car in TECHX TRAVELS -->
+      <section class="lg:col-span-5 rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm border-b border-dark-outline-variant pb-gutter-md">
+          <div>
+            <span class="font-label text-label-sm uppercase tracking-wider text-dark-primary">Car Owner Access Only</span>
+            <h1 class="font-headline text-headline-md text-dark-on-surface mt-gutter-xs">Partner Login &amp; Fleet Listing</h1>
+          </div>
+          <div role="tablist" aria-label="Owner Portal Mode" class="inline-flex rounded bg-dark-surface-container-lowest p-1 border border-dark-outline-variant">
+            <button type="button" role="tab" aria-selected="true" data-owner-tab="login" class="owner-tab-btn px-gutter-md py-1.5 rounded font-label text-label-sm bg-dark-primary-container text-dark-on-primary-container">Owner Login</button>
+            <button type="button" role="tab" aria-selected="false" data-owner-tab="register" class="owner-tab-btn px-gutter-md py-1.5 rounded font-label text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface">Add Your Car</button>
+          </div>
+        </div>
+
+        <!-- Tab 1: Car Owner Login -->
+        <div id="owner-panel-login" class="flex flex-col gap-gutter-md">
+          <div class="rounded bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div>
+              <p class="font-headline text-title-md text-dark-on-surface">Vikram Patil · Verified Owner</p>
+              <p class="font-mono text-mono-sm text-dark-on-surface-variant">Innova Crysta (Diesel) · MH 12 TX 4589</p>
+            </div>
+            <span class="px-gutter-sm py-1 rounded-full bg-success/20 text-success font-label text-label-sm">Active Partner</span>
+          </div>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-dark-on-surface">Owner mobile or email</span>
+            <input type="text" value="+91 98201 77430" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2.5 font-mono text-mono-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-dark-on-surface">Password</span>
+            <div class="relative flex items-center">
+              <input id="owner-login-pw" type="password" value="Owner@Y5S" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant pl-gutter-md pr-10 py-2.5 font-body text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+              <button type="button" id="toggle-owner-pw" aria-label="Toggle password visibility" class="absolute right-3 text-dark-on-surface-variant hover:text-dark-on-surface">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </label>
+
+          <button id="owner-signin-btn" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:bg-dark-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">login</span>
+            <span>Sign In to Owner Dispatch</span>
+          </button>
+        </div>
+
+        <!-- Tab 2: Keep Your Car in TECHX TRAVELS -->
+        <div id="owner-panel-register" class="hidden flex-col gap-gutter-md">
+          <p class="font-body text-body-md text-dark-on-surface-variant">
+            Register your car with TECHX TRAVELS to receive instant trip-grab notifications whenever your ON switch is active.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-dark-on-surface">Owner full name</span>
+              <input type="text" placeholder="Full legal name" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2 font-body text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-dark-on-surface">Mobile number</span>
+              <input type="tel" placeholder="+91 98XXXXXXXX" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2 font-mono text-mono-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+            </label>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-dark-on-surface">Car model</span>
+              <select class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2 font-body text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+                <option>Innova Crysta (Diesel)</option>
+                <option>Ertiga (Petrol / CNG)</option>
+                <option>Swift (Petrol / CNG)</option>
+                <option>Creta (Petrol / Diesel)</option>
+                <option>Aura (Petrol / CNG)</option>
+                <option>XUV700 (Petrol / Diesel)</option>
+                <option>XUV500 (Diesel)</option>
+                <option>Scorpio (Diesel)</option>
+                <option>Kia Sonet (Petrol / Diesel)</option>
+                <option>XL6 (Petrol / CNG)</option>
+                <option>Punch (Petrol / CNG)</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-dark-on-surface">Registration plate</span>
+              <input type="text" placeholder="MH 12 TX 4589" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-2 font-mono text-mono-md text-dark-on-surface uppercase focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+            </label>
+          </div>
+          <button id="register-car-btn" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:bg-dark-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">directions_car</span>
+            <span>Register Car in TECHX Fleet</span>
+          </button>
+        </div>
+
+        <div id="owner-auth-toast" class="hidden rounded bg-dark-secondary-container text-dark-on-secondary-container px-gutter-md py-2 font-body text-body-md" role="status">
+          Owner session active. Flip the top ON/OFF switch to control live trip notifications.
+        </div>
+      </section>
+
+      <!-- Right Column: Owner-Only Live Trip-Grab Message Notifications -->
+      <section class="lg:col-span-7 flex flex-col gap-gutter-lg">
+        <div class="rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm border-b border-dark-outline-variant pb-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-electric-blue text-headline-md" aria-hidden="true">notifications_active</span>
+              <div>
+                <h2 class="font-headline text-headline-md text-dark-on-surface">Owner-Only Trip Notifications</h2>
+                <p class="font-body text-body-md text-dark-on-surface-variant">Triggered automatically after a customer verifies their Gmail &amp; Mobile OTP.</p>
+              </div>
+            </div>
+            <button id="simulate-alert-btn" type="button" class="px-gutter-md py-2 rounded bg-dark-surface-container-high border border-dark-outline-variant font-label text-label-sm text-dark-primary hover:border-dark-primary">
+              + Simulate Customer Request
+            </button>
+          </div>
+
+          <!-- Offline Notice (shown when top switch is OFF) -->
+          <div id="offline-banner" class="hidden rounded-md bg-dark-surface-container-lowest border border-dark-outline-variant p-gutter-lg text-center flex-col items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-dark-outline text-headline-lg" aria-hidden="true">notifications_off</span>
+            <h3 class="font-headline text-title-lg text-dark-on-surface">Your Availability is OFF</h3>
+            <p class="font-body text-body-md text-dark-on-surface-variant max-w-md">
+              You will not receive trip-grab message notifications while offline. Turn ON the switch at the top of the page to start grabbing verified trips.
+            </p>
+          </div>
+
+          <!-- Active Incoming Trip-Grab Notification Cards -->
+          <div id="notifications-feed" class="flex flex-col gap-gutter-md">
+            <!-- Trip Alert 1 -->
+            <article id="trip-alert-1" class="rounded-md bg-dark-surface-container-low border border-electric-blue p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="px-gutter-sm py-0.5 rounded-full bg-dark-primary-container text-dark-on-primary-container font-label text-label-sm">NEW TRIP ALERT</span>
+                  <span class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">REQ #8421</span>
+                </div>
+                <span class="font-mono text-mono-md text-warning tabular-nums">Grab within <span id="grab-countdown">02:45</span></span>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div>
+                  <span class="font-label text-label-sm text-dark-on-surface-variant block">Verified Customer</span>
+                  <p class="font-headline text-title-md text-dark-on-surface">Aarav Mehta</p>
+                  <p class="font-body text-label-sm text-success">Gmail &amp; Mobile OTP Verified</p>
+                  <div class="mt-gutter-xs flex flex-wrap items-center gap-gutter-xs">
+                    <span class="font-mono text-mono-sm text-dark-primary tabular-nums">+91 98234 11902</span>
+                    <a href="tel:+919823411902" class="inline-flex items-center gap-1 px-gutter-sm py-0.5 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface hover:border-dark-primary font-label text-label-sm">
+                      <span class="material-symbols-outlined text-body-md" aria-hidden="true">call</span>
+                      <span>Call</span>
+                    </a>
+                  </div>
+                </div>
+                <div>
+                  <span class="font-label text-label-sm text-dark-on-surface-variant block">Requested Vehicle</span>
+                  <p class="font-headline text-title-md text-dark-on-surface">Innova Crysta (Diesel)</p>
+                  <p class="font-mono text-label-sm text-dark-primary tabular-nums">148 km · One Way · Est. ₹5,639</p>
+                </div>
+              </div>
+
+              <div class="rounded bg-dark-surface-container p-gutter-md flex flex-col gap-gutter-xs border border-dark-outline-variant">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant uppercase">Pickup &amp; Trip Details</span>
+                  <span class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">18 Dec 2026 · 09:30 AM</span>
+                </div>
+                <p class="font-body text-body-md text-dark-on-surface">
+                  <span class="text-dark-primary font-medium">Pickup:</span> Terminal 2, Arrival Gate 4, Mumbai Airport
+                </p>
+                <p class="font-body text-body-md text-dark-on-surface">
+                  <span class="text-dark-on-surface-variant font-medium">Drop:</span> Lane 7, Koregaon Park, Pune
+                </p>
+                <p class="font-body text-label-sm text-dark-on-surface-variant">
+                  4 Passengers · 3 Suitcases · Call customer on arrival for exact bay location
+                </p>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-gutter-md">
+                <button type="button" data-grab-id="trip-alert-1" class="grab-trip-btn flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:bg-dark-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">bolt</span>
+                  <span>Grab Trip Now</span>
+                </button>
+                <button type="button" data-decline-id="trip-alert-1" class="decline-trip-btn px-gutter-lg py-2.5 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-lg">
+                  Not Free
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Grabbed & Confirmed Trips Log -->
+        <div class="rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <h2 class="font-headline text-title-lg text-dark-on-surface">Your Confirmed Owner Trips &amp; Payouts</h2>
+            <span class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">Latest Trips</span>
+          </div>
+          <div id="confirmed-trips-list" class="flex flex-col gap-gutter-sm">
+            <div class="rounded bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <p class="font-mono text-mono-md text-dark-primary tabular-nums">TX-2026-8419</p>
+                <p class="font-body text-body-md text-dark-on-surface">Pune (Kothrud Stand) → Shirdi · Innova Crysta (Diesel)</p>
+                <p class="font-body text-label-sm text-dark-on-surface-variant">
+                  Customer: <span class="text-dark-on-surface">Rohan Deshmukh</span> ·
+                  <a href="tel:+919765044218" class="font-mono text-dark-primary hover:underline tabular-nums">+91 97650 44218</a> · 3 Passengers
+                </p>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <span class="font-mono text-mono-md text-dark-on-surface tabular-nums">+₹5,240</span>
+                <span class="px-gutter-sm py-1 rounded-full bg-warning/20 text-warning font-label text-label-sm">Pending Payout</span>
+              </div>
+            </div>
+            <div class="rounded bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <p class="font-mono text-mono-md text-dark-primary tabular-nums">TX-2026-8392</p>
+                <p class="font-body text-body-md text-dark-on-surface">Mumbai (Bandra West) → Lonavala · Innova Crysta (Diesel)</p>
+                <p class="font-body text-label-sm text-dark-on-surface-variant">
+                  Customer: <span class="text-dark-on-surface">Sneha Kulkarni</span> ·
+                  <span class="font-mono tabular-nums">+91 98211 33409</span> · Completed
+                </p>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <span class="font-mono text-mono-md text-success tabular-nums">+₹6,150</span>
+                <span class="px-gutter-sm py-1 rounded-full bg-success/20 text-success font-label text-label-sm">Paid</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      let isOnline = true;
+      let grabSec = 165;
+
+      const toggleBtn = document.getElementById('owner-availability-toggle');
+      const statusDot = document.getElementById('owner-status-dot');
+      const statusLabel = document.getElementById('owner-status-label');
+      const toggleText = document.getElementById('toggle-btn-text');
+      const offlineBanner = document.getElementById('offline-banner');
+      const feed = document.getElementById('notifications-feed');
+
+      function syncAvailabilityUI() {
+        toggleBtn.setAttribute('aria-checked', String(isOnline));
+        if (isOnline) {
+          statusDot.className = 'w-2.5 h-2.5 rounded-full bg-success';
+          statusLabel.textContent = 'Trip Alerts: ON';
+          toggleText.textContent = 'ON';
+          toggleBtn.className = 'inline-flex items-center gap-gutter-xs px-gutter-md py-1 rounded-full bg-success text-on-success font-label text-label-sm transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary';
+          offlineBanner.classList.add('hidden');
+          offlineBanner.classList.remove('flex');
+          feed.classList.remove('hidden');
+        } else {
+          statusDot.className = 'w-2.5 h-2.5 rounded-full bg-dark-outline';
+          statusLabel.textContent = 'Trip Alerts: OFF';
+          toggleText.textContent = 'OFF';
+          toggleBtn.className = 'inline-flex items-center gap-gutter-xs px-gutter-md py-1 rounded-full bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-sm transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary';
+          offlineBanner.classList.remove('hidden');
+          offlineBanner.classList.add('flex');
+          feed.classList.add('hidden');
+        }
+      }
+
+      toggleBtn.addEventListener('click', () => {
+        isOnline = !isOnline;
+        syncAvailabilityUI();
+      });
+
+      document.querySelectorAll('.owner-tab-btn').forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const target = tab.dataset.ownerTab;
+          document.querySelectorAll('.owner-tab-btn').forEach((b) => {
+            const active = b.dataset.ownerTab === target;
+            b.setAttribute('aria-selected', String(active));
+            b.className = 'owner-tab-btn px-gutter-md py-1.5 rounded font-label text-label-sm ' + (active ? 'bg-dark-primary-container text-dark-on-primary-container' : 'text-dark-on-surface-variant hover:text-dark-on-surface');
+          });
+          document.getElementById('owner-panel-login').classList.toggle('hidden', target !== 'login');
+          document.getElementById('owner-panel-login').classList.toggle('flex', target === 'login');
+          document.getElementById('owner-panel-register').classList.toggle('hidden', target !== 'register');
+          document.getElementById('owner-panel-register').classList.toggle('flex', target === 'register');
+        });
+      });
+
+      document.getElementById('toggle-owner-pw').addEventListener('click', () => {
+        const inp = document.getElementById('owner-login-pw');
+        inp.type = inp.type === 'password' ? 'text' : 'password';
+      });
+
+      document.getElementById('owner-signin-btn').addEventListener('click', () => {
+        document.getElementById('owner-auth-toast').classList.remove('hidden');
+      });
+      document.getElementById('register-car-btn').addEventListener('click', () => {
+        const toast = document.getElementById('owner-auth-toast');
+        toast.textContent = 'Vehicle added to TECHX TRAVELS fleet. Turn ON your top switch to receive trip alerts.';
+        toast.classList.remove('hidden');
+      });
+
+      setInterval(() => {
+        if (!isOnline || grabSec <= 0) return;
+        grabSec -= 1;
+        const m = String(Math.floor(grabSec / 60)).padStart(2, '0');
+        const s = String(grabSec % 60).padStart(2, '0');
+        const el = document.getElementById('grab-countdown');
+        if (el) el.textContent = `${m}:${s}`;
+      }, 1000);
+
+      let pendingPayout = 5240;
+
+      document.addEventListener('click', (e) => {
+        const grabBtn = e.target.closest('.grab-trip-btn');
+        if (grabBtn) {
+          const card = document.getElementById(grabBtn.dataset.grabId);
+          if (card) {
+            card.className = 'rounded-md bg-dark-surface-container-low border border-success p-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md';
+            card.innerHTML = '<div class="flex flex-col gap-gutter-xs"><p class="font-headline text-title-md text-success">Trip Grabbed &amp; Confirmed (TX-2026-8421)</p><p class="font-body text-body-md text-dark-on-surface-variant">Pickup: Terminal 2, Arrival Gate 4, Mumbai Airport · 18 Dec 2026, 09:30 AM</p><p class="font-body text-label-sm text-dark-on-surface">Customer: Aarav Mehta · <a href="tel:+919823411902" class="font-mono text-dark-primary hover:underline tabular-nums">+91 98234 11902</a> (Call for exact location)</p></div><div class="flex items-center gap-gutter-sm"><a href="tel:+919823411902" class="px-gutter-md py-2 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface font-label text-label-sm">Call Customer</a><a href="../confirmation/BookingConfirmation.html" class="px-gutter-md py-2 rounded bg-success text-on-success font-label text-label-sm">View Confirmation →</a></div>';
+            pendingPayout += 6250;
+            const pendingEl = document.getElementById('owner-pending-payout');
+            if (pendingEl) pendingEl.textContent = '₹' + pendingPayout.toLocaleString('en-IN');
+            const listEl = document.getElementById('confirmed-trips-list');
+            if (listEl) {
+              const row = document.createElement('div');
+              row.className = 'rounded bg-dark-surface-container-low border border-success/50 p-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm';
+              row.innerHTML = '<div class="flex flex-col gap-gutter-xs"><p class="font-mono text-mono-md text-dark-primary tabular-nums">TX-2026-8421</p><p class="font-body text-body-md text-dark-on-surface">Mumbai Airport (T2 Gate 4) → Pune · Innova Crysta (Diesel)</p><p class="font-body text-label-sm text-dark-on-surface-variant">Customer: <span class="text-dark-on-surface">Aarav Mehta</span> · <a href="tel:+919823411902" class="font-mono text-dark-primary hover:underline tabular-nums">+91 98234 11902</a> · 4 Passengers</p></div><div class="flex items-center gap-gutter-sm"><span class="font-mono text-mono-md text-dark-on-surface tabular-nums">+₹6,250</span><span class="px-gutter-sm py-1 rounded-full bg-warning/20 text-warning font-label text-label-sm">Pending Payout</span></div>';
+              listEl.prepend(row);
+            }
+          }
+          return;
+        }
+        const decBtn = e.target.closest('.decline-trip-btn');
+        if (decBtn) {
+          const card = document.getElementById(decBtn.dataset.declineId);
+          if (card) card.remove();
+        }
+      });
+
+      document.getElementById('simulate-alert-btn').addEventListener('click', () => {
+        if (!isOnline) {
+          isOnline = true;
+          syncAvailabilityUI();
+        }
+        const id = 'trip-alert-' + Date.now();
+        const el = document.createElement('article');
+        el.id = id;
+        el.className = 'rounded-md bg-dark-surface-container-low border border-electric-blue p-gutter-lg flex flex-col gap-gutter-md';
+        el.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="px-gutter-sm py-0.5 rounded-full bg-dark-primary-container text-dark-on-primary-container font-label text-label-sm">NEW TRIP ALERT</span>
+              <span class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">REQ #8425</span>
+            </div>
+            <span class="font-mono text-mono-md text-warning tabular-nums">Grab within 03:00</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <div>
+              <span class="font-label text-label-sm text-dark-on-surface-variant block">Verified Customer</span>
+              <p class="font-headline text-title-md text-dark-on-surface">Priya Nair</p>
+              <p class="font-body text-label-sm text-success">Gmail &amp; Mobile OTP Verified</p>
+              <div class="mt-gutter-xs flex flex-wrap items-center gap-gutter-xs">
+                <span class="font-mono text-mono-sm text-dark-primary tabular-nums">+91 98192 55310</span>
+                <a href="tel:+919819255310" class="inline-flex items-center gap-1 px-gutter-sm py-0.5 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface hover:border-dark-primary font-label text-label-sm">Call</a>
+              </div>
+            </div>
+            <div>
+              <span class="font-label text-label-sm text-dark-on-surface-variant block">Requested Vehicle</span>
+              <p class="font-headline text-title-md text-dark-on-surface">Innova Crysta (Diesel)</p>
+              <p class="font-mono text-label-sm text-dark-primary tabular-nums">168 km · Round Trip · Est. ₹8,940</p>
+            </div>
+          </div>
+          <div class="rounded bg-dark-surface-container p-gutter-md flex flex-col gap-gutter-xs border border-dark-outline-variant">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-sm text-dark-on-surface-variant uppercase">Pickup &amp; Trip Details</span>
+              <span class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">19 Dec 2026 · 07:00 AM</span>
+            </div>
+            <p class="font-body text-body-md text-dark-on-surface"><span class="text-dark-primary font-medium">Pickup:</span> 14th Road, Bandra West, Mumbai</p>
+            <p class="font-body text-body-md text-dark-on-surface"><span class="text-dark-on-surface-variant font-medium">Drop:</span> Alibaug Beach Resort</p>
+            <p class="font-body text-label-sm text-dark-on-surface-variant">5 Passengers · 4 Bags · Call customer for gate entry pin</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <button type="button" data-grab-id="${id}" class="grab-trip-btn flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:bg-dark-primary">Grab Trip Now</button>
+            <button type="button" data-decline-id="${id}" class="decline-trip-btn px-gutter-lg py-2.5 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface-variant font-label text-label-lg">Not Free</button>
+          </div>
+        `;
+        feed.prepend(el);
+      });
+    })();
+  </script>
+
+
+</body></html>
